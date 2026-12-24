@@ -1,0 +1,5 @@
+step,rows_removed,rows_after,note
+Raw bookings in hotels.csv,0,119390,TidyTuesday 2020-02-11 copy of the published data
+No guests on the booking,180,119210,"0 adults, 0 children and 0 babies"
+Zero nights booked,645,118565,day use or entry errors; no room-night at stake
+Negative or extreme nightly rate,2,118563,"one negative rate and one EUR 5,400 night"

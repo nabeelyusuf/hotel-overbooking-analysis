@@ -1,0 +1,367 @@
+{
+ "bookings": 118563,
+ "first_arrival": "2015-07-01",
+ "last_arrival": "2017-08-31",
+ "cancel_rate": 0.3725867260443815,
+ "cancelled": 44175,
+ "no_shows": 1193,
+ "no_show_rate": 0.010062161045182729,
+ "late_rate": 0.0531363072796741,
+ "late": 6300,
+ "by_hotel": {
+  "City hotel": {
+   "bookings": 78898,
+   "cancel_rate": 0.41908540140434486,
+   "late_rate": 0.060280361986362135,
+   "adr": 105.7891083424168,
+   "no_show_rate": 0.011508530000760476
+  },
+  "Resort hotel": {
+   "bookings": 39665,
+   "cancel_rate": 0.2800958023446363,
+   "late_rate": 0.0389260052943401,
+   "adr": 95.89796394806505,
+   "no_show_rate": 0.0071851758477246945
+  }
+ },
+ "money": {
+  "booked_total": 42708813.150000006,
+  "checked_out": 25986976.03,
+  "cancelled_value": 16272356.110000001,
+  "no_show_value": 449481.01,
+  "late_value": 1982967.67,
+  "early_value": 14738869.45,
+  "nonrefund_cancel_value": 3598937.03,
+  "lost_all_value": 16721837.120000001,
+  "lost_all_share": 0.39153129967040534,
+  "lost_all_per_year": 7717770.978461539,
+  "late_per_year": 915215.8476923077,
+  "late_value_share_of_lost": 0.11858551520205214
+ },
+ "money_by_hotel": {
+  "City hotel": {
+   "lost_value": 10879659.78,
+   "late_value": 1528332.73,
+   "booked": 25265001.78
+  },
+  "Resort hotel": {
+   "lost_value": 5842177.34,
+   "late_value": 454634.94,
+   "booked": 17443811.369999997
+  }
+ },
+ "cancel_median_days": 56.0,
+ "cancel_within_7_share": 0.11881717928435159,
+ "nonrefund": {
+  "bookings": 14586,
+  "cancel_rate": 0.9936240230357878,
+  "portugal_share": 0.9718222953517072,
+  "city_share": 0.8821472645002056,
+  "group_or_offline_share": 0.9719594131358837,
+  "agents_all_cancelled": 81
+ },
+ "no_deposit": {
+  "bookings": 103815,
+  "cancel_rate": 0.2855656697009103,
+  "cancelled": 29646
+ },
+ "uk": {
+  "bookings": 11882,
+  "cancel_rate": 0.19516916344049823,
+  "rank_by_volume": 2,
+  "late_rate": 0.01826291870055546,
+  "share_of_foreign": 0.16951038575667657
+ },
+ "portugal_nd_cancel": 0.3953557341558172,
+ "seasons": {
+  "City hotel": {
+   "Jan": 0.3984,
+   "Feb": 0.385,
+   "Mar": 0.3718,
+   "Apr": 0.4637,
+   "May": 0.4462,
+   "Jun": 0.4478,
+   "Jul": 0.4099,
+   "Aug": 0.4021,
+   "Sep": 0.4213,
+   "Oct": 0.4326,
+   "Nov": 0.3852,
+   "Dec": 0.424
+  },
+  "Resort hotel": {
+   "Jan": 0.1501,
+   "Feb": 0.2574,
+   "Mar": 0.2306,
+   "Apr": 0.2947,
+   "May": 0.2906,
+   "Jun": 0.3334,
+   "Jul": 0.3166,
+   "Aug": 0.3368,
+   "Sep": 0.3245,
+   "Oct": 0.2783,
+   "Nov": 0.1914,
+   "Dec": 0.2431
+  }
+ },
+ "prev_cancel": {
+  "bookings": 2829,
+  "cancel_rate": 0.8108872393071757,
+  "by_year": {
+   "2015": 0.9770594369134515,
+   "2016": 0.5858267716535434,
+   "2017": 0.17391304347826086
+  },
+  "n_by_year": {
+   "2015": 1918,
+   "2016": 635,
+   "2017": 276
+  }
+ },
+ "rule": {
+  "text": "Online travel agent bookings made more than 90 days before arrival",
+  "bookings": 20672,
+  "share_of_nd_bookings": 0.19912344073592447,
+  "cancel_rate": 0.4781830495356037,
+  "cancelled": 9885,
+  "share_of_nd_cancellations": 0.33343452742359847,
+  "rest_cancel_rate": 0.23767484935592895,
+  "cancelled_value": 5489114.67,
+  "first_night_kept": 1206198.75,
+  "first_night_kept_per_year": 556707.1153846154,
+  "stayers_asked": 10787,
+  "avg_first_night": 118.98618662925698,
+  "by_year": {
+   "2015": 0.4639865996649916,
+   "2016": 0.4484148600065367,
+   "2017": 0.506359840761239
+  },
+  "by_hotel": {
+   "City hotel": 0.46050420168067224,
+   "Resort hotel": 0.5176783479349186
+  }
+ },
+ "ota_by_year": {
+  "2015": 0.2681278839815425,
+  "2016": 0.3570673374895184,
+  "2017": 0.4092118095575849
+ },
+ "ota_short_cancel": 0.09321200196753567,
+ "overbook": {
+  "City hotel": {
+   "p10_min": 0.025345430824882883,
+   "p10_max": 0.06620479559748428,
+   "month_min": "Jul",
+   "month_max": "Dec",
+   "p10_median": 0.04828795494959093,
+   "mean_rate": 0.10640224516256473,
+   "median_on_books": 217.0,
+   "rooms_min": 5,
+   "rooms_max": 12
+  },
+  "Resort hotel": {
+   "p10_min": 0.006042780748663101,
+   "p10_max": 0.022178798241328773,
+   "month_min": "Nov",
+   "month_max": "Feb",
+   "p10_median": 0.015630343805690717,
+   "mean_rate": 0.040706274548777996,
+   "median_on_books": 179.0,
+   "rooms_min": 0,
+   "rooms_max": 3
+  }
+ },
+ "busy_line": {
+  "City hotel": 201.5,
+  "Resort hotel": 180.0
+ },
+ "backtest": {
+  "Rolling 9-in-10 level (last 8 weeks)|City hotel": {
+   "busy_nights": 270.0,
+   "rooms_overbooked": 2405.0,
+   "rooms_resold": 2328.0,
+   "guests_walked": 77.0,
+   "nights_with_walk": 34.0,
+   "share_nights_walk": 0.1259259259259259,
+   "revenue_recovered": 269317.5194713378,
+   "walk_cost": 18675.868732579776,
+   "net": 250641.650738758,
+   "net_if_walk_costs_4_nights": 231965.78200617823,
+   "late_lost_rooms": 4084.0,
+   "late_lost_value": 474803.66829739144,
+   "policy_order": 1.0
+  },
+  "Rolling 9-in-10 level (last 8 weeks)|Resort hotel": {
+   "busy_nights": 174.0,
+   "rooms_overbooked": 430.0,
+   "rooms_resold": 416.0,
+   "guests_walked": 14.0,
+   "nights_with_walk": 12.0,
+   "share_nights_walk": 0.06896551724137931,
+   "revenue_recovered": 47624.87040715238,
+   "walk_cost": 3283.2952004928716,
+   "net": 44341.57520665951,
+   "net_if_walk_costs_4_nights": 41058.28000616664,
+   "late_lost_rooms": 1080.0,
+   "late_lost_value": 127064.50594802399,
+   "policy_order": 1.0
+  },
+  "Rolling 9-in-10 level (last 8 weeks)|Both hotels": {
+   "busy_nights": 444.0,
+   "rooms_overbooked": 2835.0,
+   "rooms_resold": 2744.0,
+   "guests_walked": 91.0,
+   "nights_with_walk": 46.0,
+   "share_nights_walk": 0.1036036036036036,
+   "revenue_recovered": 316942.3898784902,
+   "walk_cost": 21959.163933072647,
+   "net": 294983.22594541754,
+   "net_if_walk_costs_4_nights": 273024.0620123449,
+   "late_lost_rooms": 5164.0,
+   "late_lost_value": 601868.1742454155,
+   "policy_order": 1.0
+  },
+  "Last year's 9-in-10 level for the month|City hotel": {
+   "busy_nights": 270.0,
+   "rooms_overbooked": 3525.0,
+   "rooms_resold": 2844.0,
+   "guests_walked": 681.0,
+   "nights_with_walk": 125.0,
+   "share_nights_walk": 0.46296296296296297,
+   "revenue_recovered": 332821.4983776262,
+   "walk_cost": 158050.9913577471,
+   "net": 174770.5070198791,
+   "net_if_walk_costs_4_nights": 16719.515662132006,
+   "late_lost_rooms": 4084.0,
+   "late_lost_value": 474803.66829739144,
+   "policy_order": 2.0
+  },
+  "Last year's 9-in-10 level for the month|Resort hotel": {
+   "busy_nights": 174.0,
+   "rooms_overbooked": 500.0,
+   "rooms_resold": 474.0,
+   "guests_walked": 26.0,
+   "nights_with_walk": 20.0,
+   "share_nights_walk": 0.11494252873563218,
+   "revenue_recovered": 53378.9824452958,
+   "walk_cost": 4862.028608673262,
+   "net": 48516.95383662254,
+   "net_if_walk_costs_4_nights": 43654.92522794927,
+   "late_lost_rooms": 1080.0,
+   "late_lost_value": 127064.50594802399,
+   "policy_order": 2.0
+  },
+  "Last year's 9-in-10 level for the month|Both hotels": {
+   "busy_nights": 444.0,
+   "rooms_overbooked": 4025.0,
+   "rooms_resold": 3318.0,
+   "guests_walked": 707.0,
+   "nights_with_walk": 145.0,
+   "share_nights_walk": 0.32657657657657657,
+   "revenue_recovered": 386200.480822922,
+   "walk_cost": 162913.01996642034,
+   "net": 223287.46085650168,
+   "net_if_walk_costs_4_nights": 60374.44089008134,
+   "late_lost_rooms": 5164.0,
+   "late_lost_value": 601868.1742454155,
+   "policy_order": 2.0
+  },
+  "Rolling average late loss (last 8 weeks)|City hotel": {
+   "busy_nights": 270.0,
+   "rooms_overbooked": 4216.0,
+   "rooms_resold": 3471.0,
+   "guests_walked": 745.0,
+   "nights_with_walk": 149.0,
+   "share_nights_walk": 0.5518518518518518,
+   "revenue_recovered": 402770.49776450964,
+   "walk_cost": 171527.2902987625,
+   "net": 231243.20746574714,
+   "net_if_walk_costs_4_nights": 59715.91716698464,
+   "late_lost_rooms": 4084.0,
+   "late_lost_value": 474803.66829739144,
+   "policy_order": 3.0
+  },
+  "Rolling average late loss (last 8 weeks)|Resort hotel": {
+   "busy_nights": 174.0,
+   "rooms_overbooked": 1044.0,
+   "rooms_resold": 819.0,
+   "guests_walked": 225.0,
+   "nights_with_walk": 85.0,
+   "share_nights_walk": 0.4885057471264368,
+   "revenue_recovered": 97974.70096208184,
+   "walk_cost": 52273.20320898306,
+   "net": 45701.49775309878,
+   "net_if_walk_costs_4_nights": -6571.705455884279,
+   "late_lost_rooms": 1080.0,
+   "late_lost_value": 127064.50594802399,
+   "policy_order": 3.0
+  },
+  "Rolling average late loss (last 8 weeks)|Both hotels": {
+   "busy_nights": 444.0,
+   "rooms_overbooked": 5260.0,
+   "rooms_resold": 4290.0,
+   "guests_walked": 970.0,
+   "nights_with_walk": 234.0,
+   "share_nights_walk": 0.527027027027027,
+   "revenue_recovered": 500745.1987265914,
+   "walk_cost": 223800.49350774556,
+   "net": 276944.70521884586,
+   "net_if_walk_costs_4_nights": 53144.2117111003,
+   "late_lost_rooms": 5164.0,
+   "late_lost_value": 601868.1742454155,
+   "policy_order": 3.0
+  },
+  "Headline cancellation rate (37%)|City hotel": {
+   "busy_nights": 270.0,
+   "rooms_overbooked": 22726.0,
+   "rooms_resold": 4084.0,
+   "guests_walked": 18642.0,
+   "nights_with_walk": 270.0,
+   "share_nights_walk": 1.0,
+   "revenue_recovered": 474803.66829739144,
+   "walk_cost": 4469767.380904911,
+   "net": -3994963.7126075197,
+   "net_if_walk_costs_4_nights": -8464731.09351243,
+   "late_lost_rooms": 4084.0,
+   "late_lost_value": 474803.66829739144,
+   "policy_order": 4.0
+  },
+  "Headline cancellation rate (37%)|Resort hotel": {
+   "busy_nights": 174.0,
+   "rooms_overbooked": 11957.0,
+   "rooms_resold": 1080.0,
+   "guests_walked": 10877.0,
+   "nights_with_walk": 174.0,
+   "share_nights_walk": 1.0,
+   "revenue_recovered": 127064.50594802399,
+   "walk_cost": 2588577.412603336,
+   "net": -2461512.906655312,
+   "net_if_walk_costs_4_nights": -5050090.319258648,
+   "late_lost_rooms": 1080.0,
+   "late_lost_value": 127064.50594802399,
+   "policy_order": 4.0
+  },
+  "Headline cancellation rate (37%)|Both hotels": {
+   "busy_nights": 444.0,
+   "rooms_overbooked": 34683.0,
+   "rooms_resold": 5164.0,
+   "guests_walked": 29519.0,
+   "nights_with_walk": 444.0,
+   "share_nights_walk": 1.0,
+   "revenue_recovered": 601868.1742454155,
+   "walk_cost": 7058344.793508247,
+   "net": -6456476.619262831,
+   "net_if_walk_costs_4_nights": -13514821.412771078,
+   "late_lost_rooms": 5164.0,
+   "late_lost_value": 601868.1742454155,
+   "policy_order": 4.0
+  }
+ },
+ "window_days": 56,
+ "walk_cost_nights": 2.0,
+ "late_days": 7,
+ "per_year": 0.46153846153846156,
+ "city_busy_late": {
+  "false": 0.10490432463396024,
+  "true": 0.0662534242946636
+ }
+}

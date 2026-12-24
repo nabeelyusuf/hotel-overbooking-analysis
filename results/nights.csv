@@ -1,0 +1,1559 @@
+hotel,night,month,month_num,on_books,late_lost,rate,adr,period,roll_p10
+City hotel,2015-07-15,Jul,7,30,5,0.16667,58.07,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-16,Jul,7,34,9,0.26471,62.25,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-17,Jul,7,66,10,0.15152,94.69,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-18,Jul,7,143,44,0.30769,83.52,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-19,Jul,7,83,39,0.46988,72.97,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-20,Jul,7,66,41,0.62121,72.91,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-21,Jul,7,41,23,0.56098,59.75,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-22,Jul,7,42,16,0.38095,63.59,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-23,Jul,7,77,14,0.18182,73.13,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-24,Jul,7,14,9,0.64286,40.19,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-25,Jul,7,100,35,0.35,64.18,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-26,Jul,7,71,34,0.47887,69.3,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-27,Jul,7,102,40,0.39216,68.55,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-28,Jul,7,80,27,0.3375,60.43,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-29,Jul,7,26,2,0.07692,58.12,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-30,Jul,7,20,2,0.1,57.92,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-07-31,Jul,7,19,1,0.05263,66.75,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-01,Aug,8,48,17,0.35417,81.79,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-02,Aug,8,51,17,0.33333,77.42,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-03,Aug,8,87,36,0.41379,70.29,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-04,Aug,8,60,22,0.36667,59.14,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-05,Aug,8,144,43,0.29861,61.38,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-06,Aug,8,154,41,0.26623,64.9,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-07,Aug,8,122,13,0.10656,69.01,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-08,Aug,8,167,39,0.23353,76.57,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-09,Aug,8,140,31,0.22143,80.88,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-10,Aug,8,200,43,0.215,79.59,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-11,Aug,8,192,23,0.11979,78.84,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-12,Aug,8,153,16,0.10458,81.3,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-13,Aug,8,138,19,0.13768,82.82,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-14,Aug,8,191,47,0.24607,96.83,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-15,Aug,8,225,47,0.20889,94.6,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-16,Aug,8,120,16,0.13333,84.92,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-17,Aug,8,176,25,0.14205,84.95,Set the rule (Jul 2015–Aug 2016),
+City hotel,2015-08-18,Aug,8,197,36,0.18274,87.72,Set the rule (Jul 2015–Aug 2016),0.10459
+City hotel,2015-08-19,Aug,8,140,25,0.17857,90.46,Set the rule (Jul 2015–Aug 2016),0.10366
+City hotel,2015-08-20,Aug,8,128,17,0.13281,90.41,Set the rule (Jul 2015–Aug 2016),0.10412
+City hotel,2015-08-21,Aug,8,121,18,0.14876,91.22,Set the rule (Jul 2015–Aug 2016),0.10458
+City hotel,2015-08-22,Aug,8,129,16,0.12403,91.31,Set the rule (Jul 2015–Aug 2016),0.10477
+City hotel,2015-08-23,Aug,8,119,14,0.11765,87.8,Set the rule (Jul 2015–Aug 2016),0.10497
+City hotel,2015-08-24,Aug,8,132,7,0.05303,79.52,Set the rule (Jul 2015–Aug 2016),0.10517
+City hotel,2015-08-25,Aug,8,139,9,0.06475,73.04,Set the rule (Jul 2015–Aug 2016),0.10537
+City hotel,2015-08-26,Aug,8,142,12,0.08451,72.76,Set the rule (Jul 2015–Aug 2016),0.10557
+City hotel,2015-08-27,Aug,8,124,13,0.10484,74.82,Set the rule (Jul 2015–Aug 2016),0.10576
+City hotel,2015-08-28,Aug,8,90,9,0.1,76.58,Set the rule (Jul 2015–Aug 2016),0.10596
+City hotel,2015-08-29,Aug,8,88,8,0.09091,92.92,Set the rule (Jul 2015–Aug 2016),0.10616
+City hotel,2015-08-30,Aug,8,69,7,0.10145,89.24,Set the rule (Jul 2015–Aug 2016),0.10636
+City hotel,2015-08-31,Aug,8,109,11,0.10092,86.21,Set the rule (Jul 2015–Aug 2016),0.10458
+City hotel,2015-09-01,Sep,9,107,11,0.1028,85.65,Set the rule (Jul 2015–Aug 2016),0.10046
+City hotel,2015-09-02,Sep,9,136,10,0.07353,83.94,Set the rule (Jul 2015–Aug 2016),0.08761
+City hotel,2015-09-03,Sep,9,135,6,0.04444,95.41,Set the rule (Jul 2015–Aug 2016),0.08915
+City hotel,2015-09-04,Sep,9,213,7,0.03286,94.5,Set the rule (Jul 2015–Aug 2016),0.0907
+City hotel,2015-09-05,Sep,9,226,28,0.12389,89.54,Set the rule (Jul 2015–Aug 2016),0.08771
+City hotel,2015-09-06,Sep,9,249,33,0.13253,78.68,Set the rule (Jul 2015–Aug 2016),0.08835
+City hotel,2015-09-07,Sep,9,250,40,0.16,85.08,Set the rule (Jul 2015–Aug 2016),0.08899
+City hotel,2015-09-08,Sep,9,195,31,0.15897,91.64,Set the rule (Jul 2015–Aug 2016),0.08963
+City hotel,2015-09-09,Sep,9,215,17,0.07907,96.7,Set the rule (Jul 2015–Aug 2016),0.08375
+City hotel,2015-09-10,Sep,9,215,29,0.13488,97.03,Set the rule (Jul 2015–Aug 2016),0.07692
+City hotel,2015-09-11,Sep,9,223,39,0.17489,93.35,Set the rule (Jul 2015–Aug 2016),0.07387
+City hotel,2015-09-12,Sep,9,228,35,0.15351,87.26,Set the rule (Jul 2015–Aug 2016),0.07421
+City hotel,2015-09-13,Sep,9,148,19,0.12838,92.24,Set the rule (Jul 2015–Aug 2016),0.07455
+City hotel,2015-09-14,Sep,9,183,12,0.06557,93.32,Set the rule (Jul 2015–Aug 2016),0.07489
+City hotel,2015-09-15,Sep,9,204,9,0.04412,95.58,Set the rule (Jul 2015–Aug 2016),0.07523
+City hotel,2015-09-16,Sep,9,221,11,0.04977,96.11,Set the rule (Jul 2015–Aug 2016),0.07523
+City hotel,2015-09-17,Sep,9,231,15,0.06494,90.63,Set the rule (Jul 2015–Aug 2016),0.07523
+City hotel,2015-09-18,Sep,9,228,8,0.03509,98.74,Set the rule (Jul 2015–Aug 2016),0.07523
+City hotel,2015-09-19,Sep,9,228,10,0.04386,103.39,Set the rule (Jul 2015–Aug 2016),0.07523
+City hotel,2015-09-20,Sep,9,211,37,0.17536,101.53,Set the rule (Jul 2015–Aug 2016),0.07523
+City hotel,2015-09-21,Sep,9,251,40,0.15936,98.68,Set the rule (Jul 2015–Aug 2016),0.06955
+City hotel,2015-09-22,Sep,9,233,14,0.06009,99.92,Set the rule (Jul 2015–Aug 2016),0.06516
+City hotel,2015-09-23,Sep,9,226,17,0.07522,120.19,Set the rule (Jul 2015–Aug 2016),0.05889
+City hotel,2015-09-24,Sep,9,209,13,0.0622,124.21,Set the rule (Jul 2015–Aug 2016),0.05889
+City hotel,2015-09-25,Sep,9,224,9,0.04018,158.44,Set the rule (Jul 2015–Aug 2016),0.05283
+City hotel,2015-09-26,Sep,9,203,16,0.07882,165.78,Set the rule (Jul 2015–Aug 2016),0.0512
+City hotel,2015-09-27,Sep,9,210,17,0.08095,162.12,Set the rule (Jul 2015–Aug 2016),0.0512
+City hotel,2015-09-28,Sep,9,214,18,0.08411,159.33,Set the rule (Jul 2015–Aug 2016),0.0512
+City hotel,2015-09-29,Sep,9,178,15,0.08427,142.19,Set the rule (Jul 2015–Aug 2016),0.0512
+City hotel,2015-09-30,Sep,9,151,38,0.25166,105.33,Set the rule (Jul 2015–Aug 2016),0.0512
+City hotel,2015-10-01,Oct,10,132,40,0.30303,107.75,Set the rule (Jul 2015–Aug 2016),0.0512
+City hotel,2015-10-02,Oct,10,229,18,0.0786,104.37,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-03,Oct,10,228,29,0.12719,101.43,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-04,Oct,10,184,24,0.13043,93.15,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-05,Oct,10,191,18,0.09424,101.33,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-06,Oct,10,193,14,0.07254,101.29,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-07,Oct,10,242,20,0.08264,97.7,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-08,Oct,10,248,25,0.10081,93.52,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-09,Oct,10,219,14,0.06393,100.16,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-10,Oct,10,254,32,0.12598,83.57,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-11,Oct,10,203,30,0.14778,80.28,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-12,Oct,10,199,24,0.1206,82.34,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-13,Oct,10,163,7,0.04294,89.01,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-14,Oct,10,136,4,0.02941,94.4,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-15,Oct,10,200,10,0.05,95.08,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-16,Oct,10,222,7,0.03153,97.13,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-17,Oct,10,221,5,0.02262,91.42,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-18,Oct,10,159,5,0.03145,93.43,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-19,Oct,10,216,21,0.09722,91.51,Set the rule (Jul 2015–Aug 2016),0.04711
+City hotel,2015-10-20,Oct,10,240,26,0.10833,98.7,Set the rule (Jul 2015–Aug 2016),0.04428
+City hotel,2015-10-21,Oct,10,237,22,0.09283,92.66,Set the rule (Jul 2015–Aug 2016),0.04399
+City hotel,2015-10-22,Oct,10,156,11,0.07051,100.54,Set the rule (Jul 2015–Aug 2016),0.04399
+City hotel,2015-10-23,Oct,10,133,6,0.04511,95.45,Set the rule (Jul 2015–Aug 2016),0.0434
+City hotel,2015-10-24,Oct,10,112,5,0.04464,103.5,Set the rule (Jul 2015–Aug 2016),0.04156
+City hotel,2015-10-25,Oct,10,197,2,0.01015,94.07,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-10-26,Oct,10,201,2,0.00995,92.15,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-10-27,Oct,10,187,1,0.00535,90.62,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-10-28,Oct,10,177,4,0.0226,92.81,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-10-29,Oct,10,212,11,0.05189,93.91,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-10-30,Oct,10,188,11,0.05851,89.95,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-10-31,Oct,10,109,10,0.09174,86.25,Set the rule (Jul 2015–Aug 2016),0.03763
+City hotel,2015-11-01,Nov,11,101,7,0.06931,79.63,Set the rule (Jul 2015–Aug 2016),0.03398
+City hotel,2015-11-02,Nov,11,71,3,0.04225,80.05,Set the rule (Jul 2015–Aug 2016),0.0322
+City hotel,2015-11-03,Nov,11,76,4,0.05263,79.2,Set the rule (Jul 2015–Aug 2016),0.03149
+City hotel,2015-11-04,Nov,11,104,24,0.23077,85.27,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-05,Nov,11,114,25,0.2193,81.44,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-06,Nov,11,121,9,0.07438,78.1,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-07,Nov,11,104,6,0.05769,72.11,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-08,Nov,11,99,9,0.09091,69.35,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-09,Nov,11,62,6,0.09677,75.54,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-10,Nov,11,64,5,0.07812,70.72,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-11,Nov,11,73,3,0.0411,75.87,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-12,Nov,11,69,4,0.05797,73.82,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-13,Nov,11,65,7,0.10769,75.76,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-14,Nov,11,65,7,0.10769,78.1,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-15,Nov,11,52,6,0.11538,75.58,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-16,Nov,11,44,2,0.04545,68.1,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-17,Nov,11,66,7,0.10606,69.01,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-18,Nov,11,136,10,0.07353,69.73,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-19,Nov,11,141,14,0.09929,70.9,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-20,Nov,11,200,9,0.045,71.08,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-21,Nov,11,131,6,0.0458,72.53,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-22,Nov,11,47,3,0.06383,75.71,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-23,Nov,11,178,31,0.17416,72.2,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-24,Nov,11,201,35,0.17413,72.14,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-25,Nov,11,201,35,0.17413,73.05,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-26,Nov,11,129,19,0.14729,73.56,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-27,Nov,11,116,13,0.11207,67.55,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-28,Nov,11,112,14,0.125,66.64,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-29,Nov,11,86,9,0.10465,66.83,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-11-30,Nov,11,35,7,0.2,69.22,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-01,Dec,12,44,11,0.25,75.54,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-02,Dec,12,51,8,0.15686,73.98,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-03,Dec,12,54,7,0.12963,76.81,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-04,Dec,12,90,10,0.11111,84.56,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-05,Dec,12,227,20,0.08811,79.21,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-06,Dec,12,229,17,0.07424,81.15,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-07,Dec,12,192,13,0.06771,77.19,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-08,Dec,12,63,8,0.12698,81.49,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-09,Dec,12,65,10,0.15385,72.7,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-10,Dec,12,104,13,0.125,52.84,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-11,Dec,12,106,14,0.13208,51.54,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-12,Dec,12,67,12,0.1791,73.43,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-13,Dec,12,43,13,0.30233,80.11,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-14,Dec,12,36,9,0.25,78.69,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-15,Dec,12,29,8,0.27586,79.55,Set the rule (Jul 2015–Aug 2016),0.03043
+City hotel,2015-12-16,Dec,12,39,10,0.25641,75.31,Set the rule (Jul 2015–Aug 2016),0.03149
+City hotel,2015-12-17,Dec,12,44,10,0.22727,74.75,Set the rule (Jul 2015–Aug 2016),0.03149
+City hotel,2015-12-18,Dec,12,61,10,0.16393,75.46,Set the rule (Jul 2015–Aug 2016),0.03627
+City hotel,2015-12-19,Dec,12,54,12,0.22222,79.3,Set the rule (Jul 2015–Aug 2016),0.04167
+City hotel,2015-12-20,Dec,12,41,5,0.12195,77.74,Set the rule (Jul 2015–Aug 2016),0.04345
+City hotel,2015-12-21,Dec,12,42,3,0.07143,73.75,Set the rule (Jul 2015–Aug 2016),0.04345
+City hotel,2015-12-22,Dec,12,38,3,0.07895,68.51,Set the rule (Jul 2015–Aug 2016),0.04345
+City hotel,2015-12-23,Dec,12,38,2,0.05263,68.84,Set the rule (Jul 2015–Aug 2016),0.04345
+City hotel,2015-12-24,Dec,12,58,7,0.12069,70.91,Set the rule (Jul 2015–Aug 2016),0.04345
+City hotel,2015-12-25,Dec,12,65,6,0.09231,71.76,Set the rule (Jul 2015–Aug 2016),0.04345
+City hotel,2015-12-26,Dec,12,106,7,0.06604,77.59,Set the rule (Jul 2015–Aug 2016),0.04363
+City hotel,2015-12-27,Dec,12,138,8,0.05797,82.69,Set the rule (Jul 2015–Aug 2016),0.04523
+City hotel,2015-12-28,Dec,12,167,12,0.07186,86.88,Set the rule (Jul 2015–Aug 2016),0.04563
+City hotel,2015-12-29,Dec,12,218,21,0.09633,89.66,Set the rule (Jul 2015–Aug 2016),0.04884
+City hotel,2015-12-30,Dec,12,232,37,0.15948,95.13,Set the rule (Jul 2015–Aug 2016),0.05226
+City hotel,2015-12-31,Dec,12,251,38,0.15139,99.3,Set the rule (Jul 2015–Aug 2016),0.05263
+City hotel,2016-01-01,Jan,1,195,31,0.15897,102.4,Set the rule (Jul 2015–Aug 2016),0.05263
+City hotel,2016-01-02,Jan,1,188,19,0.10106,95.22,Set the rule (Jul 2015–Aug 2016),0.05263
+City hotel,2016-01-03,Jan,1,135,16,0.11852,90.18,Set the rule (Jul 2015–Aug 2016),0.05263
+City hotel,2016-01-04,Jan,1,134,9,0.06716,86.91,Set the rule (Jul 2015–Aug 2016),0.05516
+City hotel,2016-01-05,Jan,1,64,3,0.04688,74.26,Set the rule (Jul 2015–Aug 2016),0.05783
+City hotel,2016-01-06,Jan,1,65,1,0.01538,74.12,Set the rule (Jul 2015–Aug 2016),0.05783
+City hotel,2016-01-07,Jan,1,60,4,0.06667,69.66,Set the rule (Jul 2015–Aug 2016),0.05783
+City hotel,2016-01-08,Jan,1,53,6,0.11321,72.07,Set the rule (Jul 2015–Aug 2016),0.05783
+City hotel,2016-01-09,Jan,1,58,9,0.15517,73.87,Set the rule (Jul 2015–Aug 2016),0.05797
+City hotel,2016-01-10,Jan,1,58,11,0.18966,73.7,Set the rule (Jul 2015–Aug 2016),0.05797
+City hotel,2016-01-11,Jan,1,46,10,0.21739,73.79,Set the rule (Jul 2015–Aug 2016),0.05797
+City hotel,2016-01-12,Jan,1,58,13,0.22414,74.01,Set the rule (Jul 2015–Aug 2016),0.0553
+City hotel,2016-01-13,Jan,1,54,14,0.25926,74.6,Set the rule (Jul 2015–Aug 2016),0.0553
+City hotel,2016-01-14,Jan,1,91,24,0.26374,66.23,Set the rule (Jul 2015–Aug 2016),0.0553
+City hotel,2016-01-15,Jan,1,102,23,0.22549,71.62,Set the rule (Jul 2015–Aug 2016),0.0553
+City hotel,2016-01-16,Jan,1,117,27,0.23077,72.14,Set the rule (Jul 2015–Aug 2016),0.0553
+City hotel,2016-01-17,Jan,1,78,25,0.32051,77.55,Set the rule (Jul 2015–Aug 2016),0.0553
+City hotel,2016-01-18,Jan,1,76,23,0.30263,76.5,Set the rule (Jul 2015–Aug 2016),0.0609
+City hotel,2016-01-19,Jan,1,144,22,0.15278,74.72,Set the rule (Jul 2015–Aug 2016),0.0609
+City hotel,2016-01-20,Jan,1,149,23,0.15436,74.59,Set the rule (Jul 2015–Aug 2016),0.0609
+City hotel,2016-01-21,Jan,1,123,24,0.19512,77.34,Set the rule (Jul 2015–Aug 2016),0.0609
+City hotel,2016-01-22,Jan,1,96,23,0.23958,77.4,Set the rule (Jul 2015–Aug 2016),0.06493
+City hotel,2016-01-23,Jan,1,99,22,0.22222,79.05,Set the rule (Jul 2015–Aug 2016),0.06635
+City hotel,2016-01-24,Jan,1,74,20,0.27027,78.67,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-25,Jan,1,112,30,0.26786,72.5,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-26,Jan,1,109,30,0.27523,74.21,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-27,Jan,1,110,26,0.23636,70.7,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-28,Jan,1,112,31,0.27679,80.97,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-29,Jan,1,114,37,0.32456,81.26,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-30,Jan,1,110,29,0.26364,78.65,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-01-31,Jan,1,85,25,0.29412,77.88,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-01,Feb,2,79,23,0.29114,76.14,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-02,Feb,2,67,18,0.26866,73.28,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-03,Feb,2,89,19,0.21348,74.7,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-04,Feb,2,101,22,0.21782,78.92,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-05,Feb,2,141,32,0.22695,80.57,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-06,Feb,2,206,36,0.17476,79.13,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-07,Feb,2,192,30,0.15625,76.61,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-08,Feb,2,193,20,0.10363,78.27,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-09,Feb,2,178,23,0.12921,75.05,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-10,Feb,2,128,28,0.21875,78.24,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-11,Feb,2,139,33,0.23741,81.23,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-12,Feb,2,185,39,0.21081,83.71,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-13,Feb,2,244,49,0.20082,84.6,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-14,Feb,2,182,43,0.23626,86.04,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-15,Feb,2,156,34,0.21795,83.75,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-16,Feb,2,154,31,0.2013,83.4,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-17,Feb,2,125,19,0.152,82.37,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-18,Feb,2,139,25,0.17986,85.78,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-19,Feb,2,234,31,0.13248,84.99,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-20,Feb,2,174,24,0.13793,84.84,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-21,Feb,2,135,23,0.17037,82.29,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-22,Feb,2,148,27,0.18243,84.46,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-23,Feb,2,150,23,0.15333,84.81,Set the rule (Jul 2015–Aug 2016),0.06692
+City hotel,2016-02-24,Feb,2,158,24,0.1519,87.06,Set the rule (Jul 2015–Aug 2016),0.06951
+City hotel,2016-02-25,Feb,2,156,28,0.17949,89.24,Set the rule (Jul 2015–Aug 2016),0.06951
+City hotel,2016-02-26,Feb,2,173,35,0.20231,85.02,Set the rule (Jul 2015–Aug 2016),0.06951
+City hotel,2016-02-27,Feb,2,215,47,0.2186,85.75,Set the rule (Jul 2015–Aug 2016),0.08409
+City hotel,2016-02-28,Feb,2,287,151,0.52613,76.45,Set the rule (Jul 2015–Aug 2016),0.0987
+City hotel,2016-02-29,Feb,2,275,145,0.52727,74.9,Set the rule (Jul 2015–Aug 2016),0.10235
+City hotel,2016-03-01,Mar,3,317,148,0.46688,73.86,Set the rule (Jul 2015–Aug 2016),0.10842
+City hotel,2016-03-02,Mar,3,225,46,0.20444,80.1,Set the rule (Jul 2015–Aug 2016),0.10842
+City hotel,2016-03-03,Mar,3,202,44,0.21782,84.96,Set the rule (Jul 2015–Aug 2016),0.10842
+City hotel,2016-03-04,Mar,3,221,51,0.23077,89.55,Set the rule (Jul 2015–Aug 2016),0.10842
+City hotel,2016-03-05,Mar,3,236,42,0.17797,86.63,Set the rule (Jul 2015–Aug 2016),0.11586
+City hotel,2016-03-06,Mar,3,185,31,0.16757,82.81,Set the rule (Jul 2015–Aug 2016),0.12121
+City hotel,2016-03-07,Mar,3,196,31,0.15816,83.56,Set the rule (Jul 2015–Aug 2016),0.13085
+City hotel,2016-03-08,Mar,3,201,31,0.15423,82.55,Set the rule (Jul 2015–Aug 2016),0.1352
+City hotel,2016-03-09,Mar,3,213,31,0.14554,81.09,Set the rule (Jul 2015–Aug 2016),0.14491
+City hotel,2016-03-10,Mar,3,214,29,0.13551,82.5,Set the rule (Jul 2015–Aug 2016),0.15195
+City hotel,2016-03-11,Mar,3,229,33,0.1441,82.91,Set the rule (Jul 2015–Aug 2016),0.15239
+City hotel,2016-03-12,Mar,3,222,30,0.13514,82.19,Set the rule (Jul 2015–Aug 2016),0.15239
+City hotel,2016-03-13,Mar,3,209,18,0.08612,79.79,Set the rule (Jul 2015–Aug 2016),0.15239
+City hotel,2016-03-14,Mar,3,189,17,0.08995,80.48,Set the rule (Jul 2015–Aug 2016),0.15239
+City hotel,2016-03-15,Mar,3,194,15,0.07732,80.67,Set the rule (Jul 2015–Aug 2016),0.15239
+City hotel,2016-03-16,Mar,3,188,17,0.09043,80.03,Set the rule (Jul 2015–Aug 2016),0.15195
+City hotel,2016-03-17,Mar,3,197,20,0.10152,83.69,Set the rule (Jul 2015–Aug 2016),0.14872
+City hotel,2016-03-18,Mar,3,204,25,0.12255,89.06,Set the rule (Jul 2015–Aug 2016),0.14482
+City hotel,2016-03-19,Mar,3,230,47,0.20435,91.8,Set the rule (Jul 2015–Aug 2016),0.14102
+City hotel,2016-03-20,Mar,3,256,46,0.17969,90.67,Set the rule (Jul 2015–Aug 2016),0.13672
+City hotel,2016-03-21,Mar,3,259,47,0.18147,91.2,Set the rule (Jul 2015–Aug 2016),0.13532
+City hotel,2016-03-22,Mar,3,214,25,0.11682,94.86,Set the rule (Jul 2015–Aug 2016),0.13381
+City hotel,2016-03-23,Mar,3,222,29,0.13063,98.27,Set the rule (Jul 2015–Aug 2016),0.13085
+City hotel,2016-03-24,Mar,3,247,25,0.10121,105.85,Set the rule (Jul 2015–Aug 2016),0.11642
+City hotel,2016-03-25,Mar,3,245,27,0.1102,105.09,Set the rule (Jul 2015–Aug 2016),0.11309
+City hotel,2016-03-26,Mar,3,232,32,0.13793,106.88,Set the rule (Jul 2015–Aug 2016),0.11309
+City hotel,2016-03-27,Mar,3,205,32,0.1561,101.07,Set the rule (Jul 2015–Aug 2016),0.11309
+City hotel,2016-03-28,Mar,3,195,29,0.14872,100.42,Set the rule (Jul 2015–Aug 2016),0.11309
+City hotel,2016-03-29,Mar,3,207,28,0.13527,97.8,Set the rule (Jul 2015–Aug 2016),0.11022
+City hotel,2016-03-30,Mar,3,211,28,0.1327,97.08,Set the rule (Jul 2015–Aug 2016),0.11022
+City hotel,2016-03-31,Mar,3,240,37,0.15417,97.22,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-01,Apr,4,243,38,0.15638,96.2,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-02,Apr,4,221,33,0.14932,93.07,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-03,Apr,4,179,28,0.15642,94.65,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-04,Apr,4,200,27,0.135,93.23,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-05,Apr,4,202,24,0.11881,92.05,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-06,Apr,4,233,18,0.07725,96.93,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-07,Apr,4,178,18,0.10112,98.62,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-08,Apr,4,188,19,0.10106,100.41,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-09,Apr,4,216,21,0.09722,94.78,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-10,Apr,4,212,27,0.12736,95.58,Set the rule (Jul 2015–Aug 2016),0.10257
+City hotel,2016-04-11,Apr,4,221,30,0.13575,103.89,Set the rule (Jul 2015–Aug 2016),0.10586
+City hotel,2016-04-12,Apr,4,222,25,0.11261,102.07,Set the rule (Jul 2015–Aug 2016),0.10586
+City hotel,2016-04-13,Apr,4,246,25,0.10163,104.67,Set the rule (Jul 2015–Aug 2016),0.10137
+City hotel,2016-04-14,Apr,4,217,42,0.19355,107.26,Set the rule (Jul 2015–Aug 2016),0.10117
+City hotel,2016-04-15,Apr,4,216,37,0.1713,108.27,Set the rule (Jul 2015–Aug 2016),0.10109
+City hotel,2016-04-16,Apr,4,242,45,0.18595,107.29,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-17,Apr,4,207,22,0.10628,103.14,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-18,Apr,4,221,20,0.0905,97.1,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-19,Apr,4,199,17,0.08543,96.0,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-20,Apr,4,235,17,0.07234,95.48,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-21,Apr,4,236,18,0.07627,102.49,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-22,Apr,4,213,18,0.08451,103.53,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-23,Apr,4,238,18,0.07563,104.0,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-24,Apr,4,209,24,0.11483,105.55,Set the rule (Jul 2015–Aug 2016),0.09914
+City hotel,2016-04-25,Apr,4,203,19,0.0936,104.03,Set the rule (Jul 2015–Aug 2016),0.09386
+City hotel,2016-04-26,Apr,4,220,13,0.05909,102.36,Set the rule (Jul 2015–Aug 2016),0.09046
+City hotel,2016-04-27,Apr,4,208,15,0.07212,105.89,Set the rule (Jul 2015–Aug 2016),0.09019
+City hotel,2016-04-28,Apr,4,227,20,0.08811,106.83,Set the rule (Jul 2015–Aug 2016),0.08804
+City hotel,2016-04-29,Apr,4,228,18,0.07895,107.81,Set the rule (Jul 2015–Aug 2016),0.08578
+City hotel,2016-04-30,Apr,4,231,19,0.08225,112.26,Set the rule (Jul 2015–Aug 2016),0.08497
+City hotel,2016-05-01,May,5,189,20,0.10582,115.13,Set the rule (Jul 2015–Aug 2016),0.08497
+City hotel,2016-05-02,May,5,221,15,0.06787,108.37,Set the rule (Jul 2015–Aug 2016),0.08497
+City hotel,2016-05-03,May,5,216,17,0.0787,106.89,Set the rule (Jul 2015–Aug 2016),0.08091
+City hotel,2016-05-04,May,5,221,20,0.0905,103.36,Set the rule (Jul 2015–Aug 2016),0.07729
+City hotel,2016-05-05,May,5,243,23,0.09465,104.5,Set the rule (Jul 2015–Aug 2016),0.07729
+City hotel,2016-05-06,May,5,243,21,0.08642,107.29,Set the rule (Jul 2015–Aug 2016),0.07729
+City hotel,2016-05-07,May,5,239,19,0.0795,112.29,Set the rule (Jul 2015–Aug 2016),0.07729
+City hotel,2016-05-08,May,5,151,12,0.07947,110.61,Set the rule (Jul 2015–Aug 2016),0.07729
+City hotel,2016-05-09,May,5,198,22,0.11111,106.88,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-10,May,5,226,32,0.14159,106.75,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-11,May,5,241,32,0.13278,110.04,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-12,May,5,232,21,0.09052,116.07,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-13,May,5,234,20,0.08547,117.09,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-14,May,5,233,15,0.06438,114.39,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-15,May,5,241,18,0.07469,110.2,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-16,May,5,234,22,0.09402,111.77,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-17,May,5,246,22,0.08943,114.19,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-18,May,5,244,25,0.10246,114.97,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-19,May,5,249,29,0.11647,111.7,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-20,May,5,255,44,0.17255,103.49,Set the rule (Jul 2015–Aug 2016),0.07676
+City hotel,2016-05-21,May,5,251,29,0.11554,109.97,Set the rule (Jul 2015–Aug 2016),0.07595
+City hotel,2016-05-22,May,5,230,25,0.1087,113.81,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-23,May,5,219,31,0.14155,113.17,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-24,May,5,217,32,0.14747,112.48,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-25,May,5,175,13,0.07429,115.1,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-26,May,5,229,20,0.08734,118.58,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-27,May,5,241,19,0.07884,117.0,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-28,May,5,242,19,0.07851,120.64,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-29,May,5,165,19,0.11515,111.22,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-30,May,5,210,33,0.15714,108.35,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-05-31,May,5,222,31,0.13964,109.79,Set the rule (Jul 2015–Aug 2016),0.07516
+City hotel,2016-06-01,Jun,6,212,22,0.10377,110.58,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-02,Jun,6,235,17,0.07234,112.71,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-03,Jun,6,233,15,0.06438,117.15,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-04,Jun,6,220,15,0.06818,112.76,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-05,Jun,6,165,11,0.06667,102.05,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-06,Jun,6,229,10,0.04367,104.12,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-07,Jun,6,227,13,0.05727,109.31,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-08,Jun,6,266,89,0.33459,114.09,Set the rule (Jul 2015–Aug 2016),0.07449
+City hotel,2016-06-09,Jun,6,205,41,0.2,112.93,Set the rule (Jul 2015–Aug 2016),0.07331
+City hotel,2016-06-10,Jun,6,234,26,0.11111,112.28,Set the rule (Jul 2015–Aug 2016),0.07234
+City hotel,2016-06-11,Jun,6,235,19,0.08085,112.6,Set the rule (Jul 2015–Aug 2016),0.07223
+City hotel,2016-06-12,Jun,6,184,12,0.06522,110.65,Set the rule (Jul 2015–Aug 2016),0.07015
+City hotel,2016-06-13,Jun,6,147,10,0.06803,112.0,Set the rule (Jul 2015–Aug 2016),0.06803
+City hotel,2016-06-14,Jun,6,170,17,0.1,109.12,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-15,Jun,6,210,21,0.1,112.34,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-16,Jun,6,236,19,0.08051,114.84,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-17,Jun,6,231,33,0.14286,109.08,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-18,Jun,6,246,32,0.13008,108.38,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-19,Jun,6,232,24,0.10345,109.14,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-20,Jun,6,227,24,0.10573,114.26,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-21,Jun,6,232,26,0.11207,110.44,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-22,Jun,6,209,17,0.08134,106.62,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-23,Jun,6,161,15,0.09317,101.53,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-24,Jun,6,223,1,0.00448,95.43,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-25,Jun,6,226,2,0.00885,95.58,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-26,Jun,6,176,15,0.08523,101.95,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-27,Jun,6,209,25,0.11962,108.84,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-06-28,Jun,6,231,27,0.11688,112.84,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-29,Jun,6,230,29,0.12609,112.03,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-06-30,Jun,6,235,26,0.11064,114.85,Set the rule (Jul 2015–Aug 2016),0.06727
+City hotel,2016-07-01,Jul,7,238,28,0.11765,116.68,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-07-02,Jul,7,219,32,0.14612,116.05,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-03,Jul,7,212,19,0.08962,116.4,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-04,Jul,7,226,19,0.08407,115.98,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-05,Jul,7,233,20,0.08584,116.52,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-06,Jul,7,238,18,0.07563,117.24,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-07,Jul,7,239,25,0.1046,116.54,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-08,Jul,7,243,27,0.11111,118.49,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-09,Jul,7,233,23,0.09871,117.77,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-10,Jul,7,231,16,0.06926,113.99,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-11,Jul,7,241,22,0.09129,115.68,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-12,Jul,7,232,17,0.07328,117.24,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-13,Jul,7,237,14,0.05907,116.76,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-14,Jul,7,232,11,0.04741,115.49,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-15,Jul,7,231,10,0.04329,114.72,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-16,Jul,7,237,16,0.06751,114.08,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-07-17,Jul,7,219,15,0.06849,114.61,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-07-18,Jul,7,229,14,0.06114,111.32,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-07-19,Jul,7,228,16,0.07018,113.24,Set the rule (Jul 2015–Aug 2016),0.06594
+City hotel,2016-07-20,Jul,7,218,17,0.07798,114.94,Set the rule (Jul 2015–Aug 2016),0.0648
+City hotel,2016-07-21,Jul,7,238,16,0.06723,114.28,Set the rule (Jul 2015–Aug 2016),0.06172
+City hotel,2016-07-22,Jul,7,232,15,0.06466,104.74,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-23,Jul,7,229,15,0.0655,106.71,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-24,Jul,7,207,7,0.03382,112.64,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-25,Jul,7,223,9,0.04036,110.9,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-26,Jul,7,233,12,0.0515,112.09,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-27,Jul,7,236,19,0.08051,114.6,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-28,Jul,7,229,17,0.07424,111.63,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-29,Jul,7,217,18,0.08295,113.21,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-30,Jul,7,229,13,0.05677,111.03,Set the rule (Jul 2015–Aug 2016),0.05817
+City hotel,2016-07-31,Jul,7,221,10,0.04525,109.52,Set the rule (Jul 2015–Aug 2016),0.05234
+City hotel,2016-08-01,Aug,8,202,10,0.0495,115.96,Set the rule (Jul 2015–Aug 2016),0.04554
+City hotel,2016-08-02,Aug,8,227,9,0.03965,117.01,Set the rule (Jul 2015–Aug 2016),0.04554
+City hotel,2016-08-03,Aug,8,227,9,0.03965,116.25,Set the rule (Jul 2015–Aug 2016),0.04554
+City hotel,2016-08-04,Aug,8,231,8,0.03463,118.72,Set the rule (Jul 2015–Aug 2016),0.04554
+City hotel,2016-08-05,Aug,8,228,9,0.03947,118.04,Set the rule (Jul 2015–Aug 2016),0.04554
+City hotel,2016-08-06,Aug,8,232,10,0.0431,122.76,Set the rule (Jul 2015–Aug 2016),0.04554
+City hotel,2016-08-07,Aug,8,229,13,0.05677,119.07,Set the rule (Jul 2015–Aug 2016),0.04446
+City hotel,2016-08-08,Aug,8,235,17,0.07234,120.89,Set the rule (Jul 2015–Aug 2016),0.04633
+City hotel,2016-08-09,Aug,8,239,17,0.07113,119.38,Set the rule (Jul 2015–Aug 2016),0.04427
+City hotel,2016-08-10,Aug,8,235,12,0.05106,121.68,Set the rule (Jul 2015–Aug 2016),0.04182
+City hotel,2016-08-11,Aug,8,234,10,0.04274,117.79,Set the rule (Jul 2015–Aug 2016),0.04
+City hotel,2016-08-12,Aug,8,235,10,0.04255,115.37,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-13,Aug,8,237,11,0.04641,126.18,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-14,Aug,8,235,10,0.04255,128.58,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-15,Aug,8,225,13,0.05778,127.29,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-16,Aug,8,234,11,0.04701,129.32,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-17,Aug,8,239,15,0.06276,126.95,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-18,Aug,8,239,17,0.07113,121.83,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-19,Aug,8,236,11,0.04661,124.0,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-20,Aug,8,234,20,0.08547,125.53,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-21,Aug,8,241,22,0.09129,121.27,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-22,Aug,8,244,20,0.08197,117.67,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-23,Aug,8,244,22,0.09016,120.5,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-24,Aug,8,231,23,0.09957,119.27,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-25,Aug,8,240,19,0.07917,115.29,Set the rule (Jul 2015–Aug 2016),0.03965
+City hotel,2016-08-26,Aug,8,240,18,0.075,114.55,Set the rule (Jul 2015–Aug 2016),0.04
+City hotel,2016-08-27,Aug,8,235,18,0.0766,113.61,Set the rule (Jul 2015–Aug 2016),0.04146
+City hotel,2016-08-28,Aug,8,239,21,0.08787,114.9,Set the rule (Jul 2015–Aug 2016),0.04146
+City hotel,2016-08-29,Aug,8,235,17,0.07234,112.47,Set the rule (Jul 2015–Aug 2016),0.04146
+City hotel,2016-08-30,Aug,8,220,18,0.08182,113.65,Set the rule (Jul 2015–Aug 2016),0.04146
+City hotel,2016-08-31,Aug,8,222,16,0.07207,113.84,Set the rule (Jul 2015–Aug 2016),0.04146
+City hotel,2016-09-01,Sep,9,235,14,0.05957,115.61,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-02,Sep,9,232,17,0.07328,118.27,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-03,Sep,9,227,14,0.06167,115.23,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-04,Sep,9,222,17,0.07658,115.18,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-05,Sep,9,232,20,0.08621,115.35,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-06,Sep,9,239,15,0.06276,115.85,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-07,Sep,9,237,14,0.05907,116.96,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-08,Sep,9,237,12,0.05063,123.04,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-09,Sep,9,231,13,0.05628,126.04,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-10,Sep,9,232,13,0.05603,126.88,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-11,Sep,9,223,13,0.0583,120.78,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-12,Sep,9,227,24,0.10573,119.55,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-13,Sep,9,246,22,0.08943,121.51,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-14,Sep,9,245,21,0.08571,121.99,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-15,Sep,9,248,28,0.1129,134.62,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-16,Sep,9,250,27,0.108,127.5,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-17,Sep,9,240,20,0.08333,124.05,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-18,Sep,9,220,22,0.1,118.35,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-19,Sep,9,242,20,0.08264,126.96,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-20,Sep,9,242,29,0.11983,127.67,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-21,Sep,9,241,20,0.08299,117.35,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-22,Sep,9,239,17,0.07113,125.55,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-23,Sep,9,240,18,0.075,114.03,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-24,Sep,9,241,20,0.08299,119.82,Test it (Sep 2016–Aug 2017),0.04146
+City hotel,2016-09-25,Sep,9,195,17,0.08718,125.09,Test it (Sep 2016–Aug 2017),0.04255
+City hotel,2016-09-26,Sep,9,219,14,0.06393,122.35,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-09-27,Sep,9,234,16,0.06838,124.09,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-09-28,Sep,9,236,13,0.05508,118.6,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-09-29,Sep,9,213,23,0.10798,123.49,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-09-30,Sep,9,243,24,0.09877,119.8,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-10-01,Oct,10,231,21,0.09091,118.1,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-10-02,Oct,10,207,15,0.07246,117.53,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-10-03,Oct,10,232,13,0.05603,113.86,Test it (Sep 2016–Aug 2017),0.04264
+City hotel,2016-10-04,Oct,10,230,18,0.07826,114.94,Test it (Sep 2016–Aug 2017),0.04292
+City hotel,2016-10-05,Oct,10,224,20,0.08929,120.68,Test it (Sep 2016–Aug 2017),0.04476
+City hotel,2016-10-06,Oct,10,242,20,0.08264,119.11,Test it (Sep 2016–Aug 2017),0.04651
+City hotel,2016-10-07,Oct,10,227,18,0.0793,121.31,Test it (Sep 2016–Aug 2017),0.04681
+City hotel,2016-10-08,Oct,10,229,18,0.0786,121.13,Test it (Sep 2016–Aug 2017),0.04882
+City hotel,2016-10-09,Oct,10,233,21,0.09013,113.94,Test it (Sep 2016–Aug 2017),0.04882
+City hotel,2016-10-10,Oct,10,237,32,0.13502,115.24,Test it (Sep 2016–Aug 2017),0.04882
+City hotel,2016-10-11,Oct,10,242,38,0.15702,118.67,Test it (Sep 2016–Aug 2017),0.04882
+City hotel,2016-10-12,Oct,10,241,36,0.14938,115.28,Test it (Sep 2016–Aug 2017),0.04882
+City hotel,2016-10-13,Oct,10,243,34,0.13992,112.52,Test it (Sep 2016–Aug 2017),0.05286
+City hotel,2016-10-14,Oct,10,231,12,0.05195,108.8,Test it (Sep 2016–Aug 2017),0.05556
+City hotel,2016-10-15,Oct,10,230,12,0.05217,111.6,Test it (Sep 2016–Aug 2017),0.05603
+City hotel,2016-10-16,Oct,10,186,20,0.10753,112.73,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-17,Oct,10,228,24,0.10526,115.29,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-18,Oct,10,240,32,0.13333,114.05,Test it (Sep 2016–Aug 2017),0.05729
+City hotel,2016-10-19,Oct,10,229,27,0.1179,115.1,Test it (Sep 2016–Aug 2017),0.05729
+City hotel,2016-10-20,Oct,10,222,21,0.09459,115.1,Test it (Sep 2016–Aug 2017),0.05729
+City hotel,2016-10-21,Oct,10,209,19,0.09091,115.16,Test it (Sep 2016–Aug 2017),0.05729
+City hotel,2016-10-22,Oct,10,196,10,0.05102,114.59,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-23,Oct,10,225,11,0.04889,108.48,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-24,Oct,10,233,11,0.04721,106.57,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-25,Oct,10,224,9,0.04018,104.48,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-26,Oct,10,233,11,0.04721,105.98,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-27,Oct,10,226,11,0.04867,106.59,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-28,Oct,10,245,34,0.13878,107.25,Test it (Sep 2016–Aug 2017),0.05616
+City hotel,2016-10-29,Oct,10,258,45,0.17442,110.52,Test it (Sep 2016–Aug 2017),0.05603
+City hotel,2016-10-30,Oct,10,248,31,0.125,107.87,Test it (Sep 2016–Aug 2017),0.05556
+City hotel,2016-10-31,Oct,10,240,21,0.0875,105.09,Test it (Sep 2016–Aug 2017),0.05363
+City hotel,2016-11-01,Nov,11,201,12,0.0597,98.08,Test it (Sep 2016–Aug 2017),0.05206
+City hotel,2016-11-02,Nov,11,229,20,0.08734,97.49,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-03,Nov,11,221,22,0.09955,97.72,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-04,Nov,11,215,21,0.09767,99.68,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-05,Nov,11,200,16,0.08,105.14,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-06,Nov,11,171,24,0.14035,120.33,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-07,Nov,11,209,25,0.11962,142.69,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-08,Nov,11,220,24,0.10909,142.92,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-09,Nov,11,213,27,0.12676,144.59,Test it (Sep 2016–Aug 2017),0.05083
+City hotel,2016-11-10,Nov,11,183,20,0.10929,128.83,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-11,Nov,11,209,11,0.05263,105.28,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-12,Nov,11,217,15,0.06912,100.49,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-13,Nov,11,212,20,0.09434,90.59,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-14,Nov,11,219,19,0.08676,88.8,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-15,Nov,11,191,15,0.07853,86.71,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-16,Nov,11,216,19,0.08796,87.31,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-17,Nov,11,206,24,0.1165,87.18,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-18,Nov,11,223,28,0.12556,89.62,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-19,Nov,11,218,23,0.1055,89.69,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-20,Nov,11,167,17,0.1018,87.8,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-21,Nov,11,218,13,0.05963,82.34,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-22,Nov,11,214,15,0.07009,81.8,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-23,Nov,11,173,16,0.09249,82.74,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-24,Nov,11,144,15,0.10417,84.1,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-25,Nov,11,201,20,0.0995,87.45,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-26,Nov,11,179,18,0.10056,88.41,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-27,Nov,11,145,34,0.23448,85.51,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-28,Nov,11,184,53,0.28804,81.31,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-29,Nov,11,170,45,0.26471,78.86,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-11-30,Nov,11,121,18,0.14876,83.83,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-01,Dec,12,126,19,0.15079,87.0,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-02,Dec,12,158,25,0.15823,89.09,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-03,Dec,12,202,28,0.13861,91.45,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-04,Dec,12,171,30,0.17544,91.25,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-05,Dec,12,197,30,0.15228,89.49,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-06,Dec,12,147,21,0.14286,89.22,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-07,Dec,12,152,19,0.125,89.58,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-08,Dec,12,194,20,0.10309,91.17,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-09,Dec,12,208,22,0.10577,90.11,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-10,Dec,12,206,21,0.10194,89.25,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-11,Dec,12,104,14,0.13462,88.4,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-12,Dec,12,77,14,0.18182,84.59,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-13,Dec,12,78,9,0.11538,83.87,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-14,Dec,12,84,12,0.14286,83.74,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-15,Dec,12,81,14,0.17284,85.44,Test it (Sep 2016–Aug 2017),0.05148
+City hotel,2016-12-16,Dec,12,104,16,0.15385,82.77,Test it (Sep 2016–Aug 2017),0.0516
+City hotel,2016-12-17,Dec,12,103,18,0.17476,85.68,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-18,Dec,12,100,16,0.16,86.62,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-19,Dec,12,112,13,0.11607,87.1,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-20,Dec,12,112,15,0.13393,86.62,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-21,Dec,12,112,13,0.11607,89.78,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-22,Dec,12,113,13,0.11504,94.98,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-23,Dec,12,119,9,0.07563,98.57,Test it (Sep 2016–Aug 2017),0.05183
+City hotel,2016-12-24,Dec,12,135,7,0.05185,103.79,Test it (Sep 2016–Aug 2017),0.05613
+City hotel,2016-12-25,Dec,12,146,6,0.0411,102.14,Test it (Sep 2016–Aug 2017),0.05967
+City hotel,2016-12-26,Dec,12,155,7,0.04516,102.94,Test it (Sep 2016–Aug 2017),0.06441
+City hotel,2016-12-27,Dec,12,235,12,0.05106,94.15,Test it (Sep 2016–Aug 2017),0.06961
+City hotel,2016-12-28,Dec,12,221,19,0.08597,104.42,Test it (Sep 2016–Aug 2017),0.07431
+City hotel,2016-12-29,Dec,12,235,22,0.09362,105.77,Test it (Sep 2016–Aug 2017),0.07927
+City hotel,2016-12-30,Dec,12,247,26,0.10526,115.4,Test it (Sep 2016–Aug 2017),0.07708
+City hotel,2016-12-31,Dec,12,243,25,0.10288,118.25,Test it (Sep 2016–Aug 2017),0.07286
+City hotel,2017-01-01,Jan,1,232,14,0.06034,104.61,Test it (Sep 2016–Aug 2017),0.06961
+City hotel,2017-01-02,Jan,1,202,20,0.09901,102.5,Test it (Sep 2016–Aug 2017),0.06441
+City hotel,2017-01-03,Jan,1,192,19,0.09896,103.1,Test it (Sep 2016–Aug 2017),0.06438
+City hotel,2017-01-04,Jan,1,187,19,0.1016,99.1,Test it (Sep 2016–Aug 2017),0.06438
+City hotel,2017-01-05,Jan,1,163,14,0.08589,96.57,Test it (Sep 2016–Aug 2017),0.06438
+City hotel,2017-01-06,Jan,1,134,10,0.07463,94.77,Test it (Sep 2016–Aug 2017),0.06438
+City hotel,2017-01-07,Jan,1,132,11,0.08333,94.17,Test it (Sep 2016–Aug 2017),0.06438
+City hotel,2017-01-08,Jan,1,125,15,0.12,88.03,Test it (Sep 2016–Aug 2017),0.05999
+City hotel,2017-01-09,Jan,1,127,15,0.11811,85.59,Test it (Sep 2016–Aug 2017),0.05999
+City hotel,2017-01-10,Jan,1,152,14,0.09211,81.26,Test it (Sep 2016–Aug 2017),0.05999
+City hotel,2017-01-11,Jan,1,132,11,0.08333,83.72,Test it (Sep 2016–Aug 2017),0.05999
+City hotel,2017-01-12,Jan,1,124,10,0.08065,81.64,Test it (Sep 2016–Aug 2017),0.05999
+City hotel,2017-01-13,Jan,1,134,12,0.08955,86.1,Test it (Sep 2016–Aug 2017),0.06473
+City hotel,2017-01-14,Jan,1,113,7,0.06195,93.13,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-15,Jan,1,98,9,0.09184,87.55,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-16,Jan,1,119,12,0.10084,89.68,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-17,Jan,1,114,11,0.09649,89.46,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-18,Jan,1,201,8,0.0398,84.51,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-19,Jan,1,171,10,0.05848,85.74,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-20,Jan,1,173,7,0.04046,88.13,Test it (Sep 2016–Aug 2017),0.06522
+City hotel,2017-01-21,Jan,1,153,8,0.05229,94.51,Test it (Sep 2016–Aug 2017),0.06115
+City hotel,2017-01-22,Jan,1,149,12,0.08054,90.7,Test it (Sep 2016–Aug 2017),0.06115
+City hotel,2017-01-23,Jan,1,136,15,0.11029,85.48,Test it (Sep 2016–Aug 2017),0.06602
+City hotel,2017-01-24,Jan,1,140,19,0.13571,86.29,Test it (Sep 2016–Aug 2017),0.06829
+City hotel,2017-01-25,Jan,1,156,24,0.15385,89.3,Test it (Sep 2016–Aug 2017),0.06115
+City hotel,2017-01-26,Jan,1,151,21,0.13907,88.47,Test it (Sep 2016–Aug 2017),0.05941
+City hotel,2017-01-27,Jan,1,135,14,0.1037,87.28,Test it (Sep 2016–Aug 2017),0.05517
+City hotel,2017-01-28,Jan,1,135,13,0.0963,87.27,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-01-29,Jan,1,101,14,0.13861,88.76,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-01-30,Jan,1,103,17,0.16505,90.86,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-01-31,Jan,1,106,11,0.10377,91.92,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-01,Feb,2,109,14,0.12844,95.38,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-02,Feb,2,137,18,0.13139,93.82,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-03,Feb,2,154,22,0.14286,95.4,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-04,Feb,2,160,18,0.1125,93.21,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-05,Feb,2,150,18,0.12,90.11,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-06,Feb,2,137,15,0.10949,86.3,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-07,Feb,2,153,15,0.09804,85.59,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-08,Feb,2,153,17,0.11111,86.09,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-09,Feb,2,178,20,0.11236,87.82,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-10,Feb,2,196,21,0.10714,92.31,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-11,Feb,2,191,18,0.09424,92.39,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-12,Feb,2,183,11,0.06011,91.29,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-13,Feb,2,215,11,0.05116,95.35,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-14,Feb,2,230,18,0.07826,96.87,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-15,Feb,2,233,13,0.05579,93.59,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-16,Feb,2,218,11,0.05046,94.79,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-17,Feb,2,211,12,0.05687,94.03,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-18,Feb,2,209,12,0.05742,93.83,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-19,Feb,2,176,9,0.05114,95.82,Test it (Sep 2016–Aug 2017),0.05207
+City hotel,2017-02-20,Feb,2,198,13,0.06566,95.81,Test it (Sep 2016–Aug 2017),0.05151
+City hotel,2017-02-21,Feb,2,203,14,0.06897,95.04,Test it (Sep 2016–Aug 2017),0.05151
+City hotel,2017-02-22,Feb,2,238,15,0.06303,91.79,Test it (Sep 2016–Aug 2017),0.05151
+City hotel,2017-02-23,Feb,2,218,14,0.06422,90.97,Test it (Sep 2016–Aug 2017),0.05111
+City hotel,2017-02-24,Feb,2,152,16,0.10526,102.08,Test it (Sep 2016–Aug 2017),0.05111
+City hotel,2017-02-25,Feb,2,251,69,0.2749,90.08,Test it (Sep 2016–Aug 2017),0.05111
+City hotel,2017-02-26,Feb,2,185,18,0.0973,96.39,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-02-27,Feb,2,234,20,0.08547,93.29,Test it (Sep 2016–Aug 2017),0.05173
+City hotel,2017-02-28,Feb,2,210,21,0.1,92.65,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-01,Mar,3,198,21,0.10606,92.84,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-02,Mar,3,219,20,0.09132,90.07,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-03,Mar,3,220,16,0.07273,92.74,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-04,Mar,3,205,18,0.0878,93.14,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-05,Mar,3,183,12,0.06557,92.25,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-06,Mar,3,236,22,0.09322,88.81,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-07,Mar,3,239,22,0.09205,90.41,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-08,Mar,3,211,23,0.109,92.87,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-09,Mar,3,204,22,0.10784,93.07,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-10,Mar,3,226,18,0.07965,93.93,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-11,Mar,3,231,12,0.05195,91.96,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-12,Mar,3,198,11,0.05556,86.98,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-13,Mar,3,182,16,0.08791,96.97,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-14,Mar,3,229,24,0.1048,92.41,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-15,Mar,3,243,25,0.10288,85.16,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-16,Mar,3,245,30,0.12245,87.19,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-17,Mar,3,239,21,0.08787,91.76,Test it (Sep 2016–Aug 2017),0.05404
+City hotel,2017-03-18,Mar,3,243,19,0.07819,94.33,Test it (Sep 2016–Aug 2017),0.05212
+City hotel,2017-03-19,Mar,3,233,12,0.0515,93.78,Test it (Sep 2016–Aug 2017),0.05212
+City hotel,2017-03-20,Mar,3,233,16,0.06867,91.88,Test it (Sep 2016–Aug 2017),0.05212
+City hotel,2017-03-21,Mar,3,229,14,0.06114,92.72,Test it (Sep 2016–Aug 2017),0.05212
+City hotel,2017-03-22,Mar,3,207,24,0.11594,94.26,Test it (Sep 2016–Aug 2017),0.05392
+City hotel,2017-03-23,Mar,3,221,24,0.1086,97.08,Test it (Sep 2016–Aug 2017),0.05392
+City hotel,2017-03-24,Mar,3,238,17,0.07143,99.64,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-03-25,Mar,3,239,15,0.06276,99.91,Test it (Sep 2016–Aug 2017),0.05633
+City hotel,2017-03-26,Mar,3,175,10,0.05714,96.34,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-03-27,Mar,3,225,12,0.05333,93.78,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-03-28,Mar,3,225,11,0.04889,92.77,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-03-29,Mar,3,207,11,0.05314,92.93,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-03-30,Mar,3,232,16,0.06897,94.64,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-03-31,Mar,3,226,15,0.06637,101.92,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-04-01,Apr,4,227,13,0.05727,107.6,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-04-02,Apr,4,195,7,0.0359,113.96,Test it (Sep 2016–Aug 2017),0.05567
+City hotel,2017-04-03,Apr,4,232,10,0.0431,115.01,Test it (Sep 2016–Aug 2017),0.05444
+City hotel,2017-04-04,Apr,4,227,10,0.04405,116.38,Test it (Sep 2016–Aug 2017),0.05264
+City hotel,2017-04-05,Apr,4,232,17,0.07328,116.16,Test it (Sep 2016–Aug 2017),0.05254
+City hotel,2017-04-06,Apr,4,239,17,0.07113,121.07,Test it (Sep 2016–Aug 2017),0.05254
+City hotel,2017-04-07,Apr,4,228,13,0.05702,124.53,Test it (Sep 2016–Aug 2017),0.05254
+City hotel,2017-04-08,Apr,4,232,14,0.06034,123.34,Test it (Sep 2016–Aug 2017),0.05254
+City hotel,2017-04-09,Apr,4,215,18,0.08372,122.38,Test it (Sep 2016–Aug 2017),0.05173
+City hotel,2017-04-10,Apr,4,236,17,0.07203,125.87,Test it (Sep 2016–Aug 2017),0.05133
+City hotel,2017-04-11,Apr,4,226,8,0.0354,129.88,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-04-12,Apr,4,224,14,0.0625,131.77,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-04-13,Apr,4,242,18,0.07438,131.78,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-04-14,Apr,4,242,20,0.08264,131.28,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-04-15,Apr,4,231,19,0.08225,133.39,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-04-16,Apr,4,229,13,0.05677,131.67,Test it (Sep 2016–Aug 2017),0.05115
+City hotel,2017-04-17,Apr,4,216,9,0.04167,130.37,Test it (Sep 2016–Aug 2017),0.05132
+City hotel,2017-04-18,Apr,4,202,8,0.0396,125.61,Test it (Sep 2016–Aug 2017),0.0508
+City hotel,2017-04-19,Apr,4,220,3,0.01364,124.97,Test it (Sep 2016–Aug 2017),0.0508
+City hotel,2017-04-20,Apr,4,225,3,0.01333,124.83,Test it (Sep 2016–Aug 2017),0.05132
+City hotel,2017-04-21,Apr,4,225,8,0.03556,124.38,Test it (Sep 2016–Aug 2017),0.05132
+City hotel,2017-04-22,Apr,4,226,7,0.03097,125.35,Test it (Sep 2016–Aug 2017),0.05132
+City hotel,2017-04-23,Apr,4,196,8,0.04082,118.5,Test it (Sep 2016–Aug 2017),0.05173
+City hotel,2017-04-24,Apr,4,230,9,0.03913,117.15,Test it (Sep 2016–Aug 2017),0.0502
+City hotel,2017-04-25,Apr,4,226,9,0.03982,118.76,Test it (Sep 2016–Aug 2017),0.04647
+City hotel,2017-04-26,Apr,4,229,7,0.03057,121.33,Test it (Sep 2016–Aug 2017),0.04358
+City hotel,2017-04-27,Apr,4,233,13,0.05579,123.63,Test it (Sep 2016–Aug 2017),0.04239
+City hotel,2017-04-28,Apr,4,241,18,0.07469,128.47,Test it (Sep 2016–Aug 2017),0.04064
+City hotel,2017-04-29,Apr,4,244,21,0.08607,132.29,Test it (Sep 2016–Aug 2017),0.03775
+City hotel,2017-04-30,Apr,4,233,17,0.07296,132.17,Test it (Sep 2016–Aug 2017),0.03775
+City hotel,2017-05-01,May,5,214,13,0.06075,130.32,Test it (Sep 2016–Aug 2017),0.03751
+City hotel,2017-05-02,May,5,209,12,0.05742,124.56,Test it (Sep 2016–Aug 2017),0.03751
+City hotel,2017-05-03,May,5,231,19,0.08225,125.98,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-04,May,5,234,19,0.0812,130.23,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-05,May,5,237,16,0.06751,130.05,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-06,May,5,236,15,0.06356,129.08,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-07,May,5,223,10,0.04484,123.49,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-08,May,5,211,14,0.06635,123.21,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-09,May,5,236,26,0.11017,123.04,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-10,May,5,252,35,0.13889,131.47,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-11,May,5,229,14,0.06114,135.18,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-12,May,5,223,14,0.06278,142.35,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-13,May,5,227,14,0.06167,140.59,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-14,May,5,231,10,0.04329,135.57,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-15,May,5,220,14,0.06364,131.93,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-16,May,5,233,11,0.04721,132.7,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-17,May,5,231,13,0.05628,137.09,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-18,May,5,232,13,0.05603,139.72,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-19,May,5,235,13,0.05532,140.9,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-20,May,5,234,11,0.04701,144.9,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-21,May,5,227,11,0.04846,142.27,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-22,May,5,235,13,0.05532,140.25,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-23,May,5,233,14,0.06009,141.61,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-24,May,5,231,12,0.05195,135.84,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-25,May,5,231,7,0.0303,133.36,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-26,May,5,233,11,0.04721,136.26,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-27,May,5,228,8,0.03509,134.01,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-28,May,5,214,23,0.10748,125.96,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-29,May,5,207,25,0.12077,122.66,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-30,May,5,203,23,0.1133,127.4,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-05-31,May,5,226,27,0.11947,125.65,Test it (Sep 2016–Aug 2017),0.03573
+City hotel,2017-06-01,Jun,6,206,7,0.03398,130.7,Test it (Sep 2016–Aug 2017),0.03548
+City hotel,2017-06-02,Jun,6,228,7,0.0307,129.1,Test it (Sep 2016–Aug 2017),0.03548
+City hotel,2017-06-03,Jun,6,220,6,0.02727,132.77,Test it (Sep 2016–Aug 2017),0.03524
+City hotel,2017-06-04,Jun,6,205,6,0.02927,130.8,Test it (Sep 2016–Aug 2017),0.03524
+City hotel,2017-06-05,Jun,6,226,10,0.04425,132.45,Test it (Sep 2016–Aug 2017),0.03524
+City hotel,2017-06-06,Jun,6,230,11,0.04783,137.09,Test it (Sep 2016–Aug 2017),0.03524
+City hotel,2017-06-07,Jun,6,229,10,0.04367,136.82,Test it (Sep 2016–Aug 2017),0.03524
+City hotel,2017-06-08,Jun,6,226,9,0.03982,142.77,Test it (Sep 2016–Aug 2017),0.03453
+City hotel,2017-06-09,Jun,6,221,4,0.0181,140.69,Test it (Sep 2016–Aug 2017),0.03248
+City hotel,2017-06-10,Jun,6,217,5,0.02304,138.9,Test it (Sep 2016–Aug 2017),0.03084
+City hotel,2017-06-11,Jun,6,198,10,0.05051,134.09,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-12,Jun,6,214,14,0.06542,133.31,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-13,Jun,6,221,18,0.08145,129.34,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-14,Jun,6,227,11,0.04846,126.82,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-15,Jun,6,229,12,0.0524,130.69,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-16,Jun,6,225,11,0.04889,126.56,Test it (Sep 2016–Aug 2017),0.03044
+City hotel,2017-06-17,Jun,6,227,15,0.06608,132.01,Test it (Sep 2016–Aug 2017),0.02979
+City hotel,2017-06-18,Jun,6,207,15,0.07246,125.87,Test it (Sep 2016–Aug 2017),0.02979
+City hotel,2017-06-19,Jun,6,214,10,0.04673,127.53,Test it (Sep 2016–Aug 2017),0.02979
+City hotel,2017-06-20,Jun,6,231,13,0.05628,134.36,Test it (Sep 2016–Aug 2017),0.02979
+City hotel,2017-06-21,Jun,6,234,12,0.05128,136.07,Test it (Sep 2016–Aug 2017),0.03044
+City hotel,2017-06-22,Jun,6,227,15,0.06608,132.29,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-23,Jun,6,218,13,0.05963,127.7,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-24,Jun,6,219,14,0.06393,125.89,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-25,Jun,6,217,6,0.02765,122.41,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-26,Jun,6,231,7,0.0303,121.35,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-27,Jun,6,209,11,0.05263,120.99,Test it (Sep 2016–Aug 2017),0.03063
+City hotel,2017-06-28,Jun,6,233,19,0.08155,121.58,Test it (Sep 2016–Aug 2017),0.03234
+City hotel,2017-06-29,Jun,6,227,14,0.06167,125.45,Test it (Sep 2016–Aug 2017),0.03234
+City hotel,2017-06-30,Jun,6,221,9,0.04072,126.73,Test it (Sep 2016–Aug 2017),0.03234
+City hotel,2017-07-01,Jul,7,221,5,0.02262,123.96,Test it (Sep 2016–Aug 2017),0.03234
+City hotel,2017-07-02,Jul,7,207,6,0.02899,125.91,Test it (Sep 2016–Aug 2017),0.0305
+City hotel,2017-07-03,Jul,7,215,7,0.03256,126.42,Test it (Sep 2016–Aug 2017),0.0303
+City hotel,2017-07-04,Jul,7,240,20,0.08333,120.0,Test it (Sep 2016–Aug 2017),0.0303
+City hotel,2017-07-05,Jul,7,233,9,0.03863,121.53,Test it (Sep 2016–Aug 2017),0.0303
+City hotel,2017-07-06,Jul,7,224,7,0.03125,121.53,Test it (Sep 2016–Aug 2017),0.0303
+City hotel,2017-07-07,Jul,7,223,3,0.01345,120.41,Test it (Sep 2016–Aug 2017),0.0303
+City hotel,2017-07-08,Jul,7,225,4,0.01778,118.75,Test it (Sep 2016–Aug 2017),0.02979
+City hotel,2017-07-09,Jul,7,225,6,0.02667,121.89,Test it (Sep 2016–Aug 2017),0.02913
+City hotel,2017-07-10,Jul,7,229,8,0.03493,124.5,Test it (Sep 2016–Aug 2017),0.02913
+City hotel,2017-07-11,Jul,7,228,9,0.03947,124.85,Test it (Sep 2016–Aug 2017),0.02913
+City hotel,2017-07-12,Jul,7,231,6,0.02597,122.87,Test it (Sep 2016–Aug 2017),0.02913
+City hotel,2017-07-13,Jul,7,230,6,0.02609,122.31,Test it (Sep 2016–Aug 2017),0.02913
+City hotel,2017-07-14,Jul,7,230,8,0.03478,124.2,Test it (Sep 2016–Aug 2017),0.02832
+City hotel,2017-07-15,Jul,7,227,14,0.06167,123.04,Test it (Sep 2016–Aug 2017),0.02746
+City hotel,2017-07-16,Jul,7,229,14,0.06114,124.7,Test it (Sep 2016–Aug 2017),0.02697
+City hotel,2017-07-17,Jul,7,231,8,0.03463,122.88,Test it (Sep 2016–Aug 2017),0.02697
+City hotel,2017-07-18,Jul,7,227,4,0.01762,121.37,Test it (Sep 2016–Aug 2017),0.02697
+City hotel,2017-07-19,Jul,7,228,5,0.02193,120.92,Test it (Sep 2016–Aug 2017),0.02632
+City hotel,2017-07-20,Jul,7,228,5,0.02193,123.34,Test it (Sep 2016–Aug 2017),0.02603
+City hotel,2017-07-21,Jul,7,219,5,0.02283,125.79,Test it (Sep 2016–Aug 2017),0.02603
+City hotel,2017-07-22,Jul,7,225,5,0.02222,126.66,Test it (Sep 2016–Aug 2017),0.02603
+City hotel,2017-07-23,Jul,7,227,7,0.03084,130.12,Test it (Sep 2016–Aug 2017),0.02603
+City hotel,2017-07-24,Jul,7,221,10,0.04525,133.85,Test it (Sep 2016–Aug 2017),0.02603
+City hotel,2017-07-25,Jul,7,234,11,0.04701,135.6,Test it (Sep 2016–Aug 2017),0.02451
+City hotel,2017-07-26,Jul,7,229,11,0.04803,133.09,Test it (Sep 2016–Aug 2017),0.02283
+City hotel,2017-07-27,Jul,7,232,10,0.0431,129.46,Test it (Sep 2016–Aug 2017),0.02228
+City hotel,2017-07-28,Jul,7,228,9,0.03947,130.59,Test it (Sep 2016–Aug 2017),0.02228
+City hotel,2017-07-29,Jul,7,219,9,0.0411,130.92,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-07-30,Jul,7,201,10,0.04975,131.42,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-07-31,Jul,7,229,14,0.06114,128.22,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-01,Aug,8,226,16,0.0708,132.86,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-02,Aug,8,233,10,0.04292,137.73,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-03,Aug,8,233,12,0.0515,134.26,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-04,Aug,8,234,11,0.04701,135.86,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-05,Aug,8,220,8,0.03636,135.78,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-06,Aug,8,226,10,0.04425,134.4,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-07,Aug,8,235,12,0.05106,138.8,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-08,Aug,8,236,11,0.04661,137.85,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-09,Aug,8,237,15,0.06329,139.09,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-10,Aug,8,241,19,0.07884,139.15,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-11,Aug,8,240,18,0.075,142.33,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-12,Aug,8,238,13,0.05462,142.5,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-13,Aug,8,214,6,0.02804,138.82,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-14,Aug,8,225,2,0.00889,141.15,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-15,Aug,8,225,7,0.03111,142.16,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-16,Aug,8,230,10,0.04348,137.6,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-17,Aug,8,228,7,0.0307,136.93,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-18,Aug,8,228,6,0.02632,136.57,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-19,Aug,8,229,12,0.0524,135.42,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-20,Aug,8,228,8,0.03509,130.94,Test it (Sep 2016–Aug 2017),0.02242
+City hotel,2017-08-21,Aug,8,232,10,0.0431,127.97,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-22,Aug,8,229,7,0.03057,127.68,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-23,Aug,8,230,7,0.03043,130.07,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-24,Aug,8,228,6,0.02632,132.92,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-25,Aug,8,224,3,0.01339,136.3,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-26,Aug,8,227,4,0.01762,132.01,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-27,Aug,8,199,6,0.03015,131.07,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-28,Aug,8,219,6,0.0274,125.11,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-29,Aug,8,217,5,0.02304,125.49,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-30,Aug,8,208,6,0.02885,121.14,Test it (Sep 2016–Aug 2017),0.02208
+City hotel,2017-08-31,Aug,8,229,6,0.0262,122.62,Test it (Sep 2016–Aug 2017),0.02208
+Resort hotel,2015-07-15,Jul,7,188,5,0.0266,123.28,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-16,Jul,7,188,8,0.04255,125.66,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-17,Jul,7,186,10,0.05376,131.16,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-18,Jul,7,186,7,0.03763,134.9,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-19,Jul,7,176,4,0.02273,133.83,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-20,Jul,7,186,7,0.03763,136.78,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-21,Jul,7,188,7,0.03723,135.15,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-22,Jul,7,189,6,0.03175,137.93,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-23,Jul,7,187,6,0.03209,141.35,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-24,Jul,7,187,7,0.03743,144.97,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-25,Jul,7,191,7,0.03665,144.97,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-26,Jul,7,173,6,0.03468,143.77,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-27,Jul,7,185,3,0.01622,140.07,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-28,Jul,7,183,4,0.02186,140.4,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-29,Jul,7,188,6,0.03191,142.03,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-30,Jul,7,187,8,0.04278,140.54,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-07-31,Jul,7,183,4,0.02186,140.89,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-01,Aug,8,191,11,0.05759,148.63,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-02,Aug,8,176,8,0.04545,145.38,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-03,Aug,8,185,7,0.03784,149.67,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-04,Aug,8,190,8,0.04211,152.0,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-05,Aug,8,191,9,0.04712,153.39,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-06,Aug,8,187,7,0.03743,155.1,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-07,Aug,8,189,7,0.03704,153.58,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-08,Aug,8,191,10,0.05236,157.0,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-09,Aug,8,180,9,0.05,155.32,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-10,Aug,8,189,7,0.03704,160.99,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-11,Aug,8,189,6,0.03175,161.01,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-12,Aug,8,188,9,0.04787,160.25,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-13,Aug,8,193,11,0.05699,161.87,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-14,Aug,8,193,11,0.05699,161.46,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-15,Aug,8,187,5,0.02674,159.71,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-16,Aug,8,188,10,0.05319,159.99,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-17,Aug,8,188,5,0.0266,156.83,Set the rule (Jul 2015–Aug 2016),
+Resort hotel,2015-08-18,Aug,8,186,5,0.02688,157.33,Set the rule (Jul 2015–Aug 2016),0.02247
+Resort hotel,2015-08-19,Aug,8,184,4,0.02174,157.16,Set the rule (Jul 2015–Aug 2016),0.02255
+Resort hotel,2015-08-20,Aug,8,183,0,0.0,155.85,Set the rule (Jul 2015–Aug 2016),0.02264
+Resort hotel,2015-08-21,Aug,8,180,0,0.0,158.3,Set the rule (Jul 2015–Aug 2016),0.02273
+Resort hotel,2015-08-22,Aug,8,184,2,0.01087,160.8,Set the rule (Jul 2015–Aug 2016),0.02311
+Resort hotel,2015-08-23,Aug,8,182,3,0.01648,160.6,Set the rule (Jul 2015–Aug 2016),0.0235
+Resort hotel,2015-08-24,Aug,8,187,4,0.02139,161.39,Set the rule (Jul 2015–Aug 2016),0.02389
+Resort hotel,2015-08-25,Aug,8,186,4,0.02151,159.61,Set the rule (Jul 2015–Aug 2016),0.02427
+Resort hotel,2015-08-26,Aug,8,187,6,0.03209,157.05,Set the rule (Jul 2015–Aug 2016),0.02229
+Resort hotel,2015-08-27,Aug,8,185,3,0.01622,151.34,Set the rule (Jul 2015–Aug 2016),0.02186
+Resort hotel,2015-08-28,Aug,8,187,4,0.02139,145.44,Set the rule (Jul 2015–Aug 2016),0.02182
+Resort hotel,2015-08-29,Aug,8,186,4,0.02151,136.1,Set the rule (Jul 2015–Aug 2016),0.02063
+Resort hotel,2015-08-30,Aug,8,169,5,0.02959,127.22,Set the rule (Jul 2015–Aug 2016),0.01646
+Resort hotel,2015-08-31,Aug,8,169,5,0.02959,124.13,Set the rule (Jul 2015–Aug 2016),0.01648
+Resort hotel,2015-09-01,Sep,9,186,5,0.02688,119.64,Set the rule (Jul 2015–Aug 2016),0.01697
+Resort hotel,2015-09-02,Sep,9,192,9,0.04688,115.2,Set the rule (Jul 2015–Aug 2016),0.01746
+Resort hotel,2015-09-03,Sep,9,192,11,0.05729,112.94,Set the rule (Jul 2015–Aug 2016),0.0163
+Resort hotel,2015-09-04,Sep,9,194,13,0.06701,108.98,Set the rule (Jul 2015–Aug 2016),0.01632
+Resort hotel,2015-09-05,Sep,9,193,12,0.06218,107.46,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2015-09-06,Sep,9,188,8,0.04255,105.84,Set the rule (Jul 2015–Aug 2016),0.01638
+Resort hotel,2015-09-07,Sep,9,193,12,0.06218,106.39,Set the rule (Jul 2015–Aug 2016),0.0164
+Resort hotel,2015-09-08,Sep,9,195,12,0.06154,105.32,Set the rule (Jul 2015–Aug 2016),0.01643
+Resort hotel,2015-09-09,Sep,9,193,14,0.07254,107.56,Set the rule (Jul 2015–Aug 2016),0.01646
+Resort hotel,2015-09-10,Sep,9,195,12,0.06154,103.16,Set the rule (Jul 2015–Aug 2016),0.01648
+Resort hotel,2015-09-11,Sep,9,193,11,0.05699,101.76,Set the rule (Jul 2015–Aug 2016),0.01697
+Resort hotel,2015-09-12,Sep,9,196,11,0.05612,87.03,Set the rule (Jul 2015–Aug 2016),0.01746
+Resort hotel,2015-09-13,Sep,9,182,8,0.04396,83.05,Set the rule (Jul 2015–Aug 2016),0.01796
+Resort hotel,2015-09-14,Sep,9,191,7,0.03665,79.11,Set the rule (Jul 2015–Aug 2016),0.01845
+Resort hotel,2015-09-15,Sep,9,191,7,0.03665,77.6,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-16,Sep,9,180,6,0.03333,82.03,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-17,Sep,9,188,4,0.02128,81.15,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-18,Sep,9,185,4,0.02162,81.72,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-19,Sep,9,186,3,0.01613,80.38,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-20,Sep,9,183,4,0.02186,78.73,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-21,Sep,9,187,4,0.02139,81.58,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-22,Sep,9,188,5,0.0266,82.53,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-23,Sep,9,188,8,0.04255,80.72,Set the rule (Jul 2015–Aug 2016),0.01894
+Resort hotel,2015-09-24,Sep,9,188,6,0.03191,76.17,Set the rule (Jul 2015–Aug 2016),0.01888
+Resort hotel,2015-09-25,Sep,9,177,3,0.01695,76.43,Set the rule (Jul 2015–Aug 2016),0.01888
+Resort hotel,2015-09-26,Sep,9,186,3,0.01613,73.77,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2015-09-27,Sep,9,185,2,0.01081,71.81,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2015-09-28,Sep,9,183,3,0.01639,70.1,Set the rule (Jul 2015–Aug 2016),0.01888
+Resort hotel,2015-09-29,Sep,9,186,3,0.01613,68.37,Set the rule (Jul 2015–Aug 2016),0.01888
+Resort hotel,2015-09-30,Sep,9,192,8,0.04167,66.01,Set the rule (Jul 2015–Aug 2016),0.01888
+Resort hotel,2015-10-01,Oct,10,190,8,0.04211,66.84,Set the rule (Jul 2015–Aug 2016),0.01888
+Resort hotel,2015-10-02,Oct,10,193,10,0.05181,66.06,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2015-10-03,Oct,10,183,5,0.02732,66.36,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2015-10-04,Oct,10,180,5,0.02778,64.71,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2015-10-05,Oct,10,198,19,0.09596,65.14,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2015-10-06,Oct,10,205,21,0.10244,64.12,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-07,Oct,10,203,22,0.10837,63.61,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-08,Oct,10,202,21,0.10396,62.78,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-09,Oct,10,186,19,0.10215,63.89,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-10,Oct,10,204,21,0.10294,66.12,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-11,Oct,10,185,17,0.09189,67.59,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-12,Oct,10,173,18,0.10405,62.79,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-13,Oct,10,149,18,0.12081,62.73,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-14,Oct,10,153,19,0.12418,60.43,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-15,Oct,10,199,19,0.09548,55.9,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-16,Oct,10,197,19,0.09645,54.51,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-17,Oct,10,199,20,0.1005,55.17,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-18,Oct,10,202,21,0.10396,55.72,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-19,Oct,10,153,1,0.00654,57.38,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-20,Oct,10,159,2,0.01258,58.89,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-21,Oct,10,175,3,0.01714,61.47,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-10-22,Oct,10,186,5,0.02688,60.53,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2015-10-23,Oct,10,181,4,0.0221,59.72,Set the rule (Jul 2015–Aug 2016),0.0163
+Resort hotel,2015-10-24,Oct,10,168,9,0.05357,59.16,Set the rule (Jul 2015–Aug 2016),0.01644
+Resort hotel,2015-10-25,Oct,10,129,5,0.03876,57.72,Set the rule (Jul 2015–Aug 2016),0.01667
+Resort hotel,2015-10-26,Oct,10,111,5,0.04505,56.18,Set the rule (Jul 2015–Aug 2016),0.0163
+Resort hotel,2015-10-27,Oct,10,118,3,0.02542,55.75,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2015-10-28,Oct,10,104,2,0.01923,55.87,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2015-10-29,Oct,10,91,2,0.02198,54.3,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-10-30,Oct,10,101,1,0.0099,53.03,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-10-31,Oct,10,144,25,0.17361,46.04,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-11-01,Nov,11,81,8,0.09877,49.81,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-11-02,Nov,11,79,1,0.01266,48.66,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-11-03,Nov,11,115,2,0.01739,45.29,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-11-04,Nov,11,110,2,0.01818,43.73,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-11-05,Nov,11,111,2,0.01802,45.21,Set the rule (Jul 2015–Aug 2016),0.01626
+Resort hotel,2015-11-06,Nov,11,117,1,0.00855,46.93,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-07,Nov,11,146,3,0.02055,47.91,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-08,Nov,11,145,2,0.01379,48.31,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-09,Nov,11,155,6,0.03871,48.72,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-10,Nov,11,160,5,0.03125,49.32,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-11,Nov,11,173,9,0.05202,48.67,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-12,Nov,11,191,12,0.06283,48.17,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2015-11-13,Nov,11,192,13,0.06771,50.24,Set the rule (Jul 2015–Aug 2016),0.01439
+Resort hotel,2015-11-14,Nov,11,179,13,0.07263,50.0,Set the rule (Jul 2015–Aug 2016),0.01439
+Resort hotel,2015-11-15,Nov,11,58,4,0.06897,48.08,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-16,Nov,11,74,1,0.01351,42.63,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-17,Nov,11,77,1,0.01299,43.99,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-18,Nov,11,126,4,0.03175,49.19,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-19,Nov,11,116,3,0.02586,51.2,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-20,Nov,11,151,14,0.09272,54.72,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-21,Nov,11,194,16,0.08247,50.49,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-22,Nov,11,95,2,0.02105,54.76,Set the rule (Jul 2015–Aug 2016),0.01323
+Resort hotel,2015-11-23,Nov,11,97,5,0.05155,51.13,Set the rule (Jul 2015–Aug 2016),0.01309
+Resort hotel,2015-11-24,Nov,11,75,3,0.04,43.19,Set the rule (Jul 2015–Aug 2016),0.01282
+Resort hotel,2015-11-25,Nov,11,74,3,0.04054,41.77,Set the rule (Jul 2015–Aug 2016),0.01282
+Resort hotel,2015-11-26,Nov,11,67,3,0.04478,42.5,Set the rule (Jul 2015–Aug 2016),0.01282
+Resort hotel,2015-11-27,Nov,11,91,6,0.06593,45.23,Set the rule (Jul 2015–Aug 2016),0.01282
+Resort hotel,2015-11-28,Nov,11,103,7,0.06796,47.67,Set the rule (Jul 2015–Aug 2016),0.01282
+Resort hotel,2015-11-29,Nov,11,36,1,0.02778,51.38,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-11-30,Nov,11,56,0,0.0,43.88,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-01,Dec,12,69,0,0.0,42.12,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-02,Dec,12,80,0,0.0,42.01,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-03,Dec,12,87,2,0.02299,42.28,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-04,Dec,12,52,1,0.01923,46.65,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-05,Dec,12,211,57,0.27014,59.8,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-06,Dec,12,212,58,0.27358,61.29,Set the rule (Jul 2015–Aug 2016),0.01325
+Resort hotel,2015-12-07,Dec,12,173,42,0.24277,60.95,Set the rule (Jul 2015–Aug 2016),0.01282
+Resort hotel,2015-12-08,Dec,12,38,2,0.05263,46.81,Set the rule (Jul 2015–Aug 2016),0.01262
+Resort hotel,2015-12-09,Dec,12,60,2,0.03333,41.35,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-10,Dec,12,48,2,0.04167,38.63,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-11,Dec,12,46,3,0.06522,39.28,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-12,Dec,12,61,4,0.06557,46.32,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-13,Dec,12,29,0,0.0,41.92,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-14,Dec,12,43,0,0.0,37.88,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-15,Dec,12,50,1,0.02,41.13,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-16,Dec,12,53,1,0.01887,40.9,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-17,Dec,12,55,3,0.05455,42.2,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-18,Dec,12,48,1,0.02083,46.05,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-19,Dec,12,59,0,0.0,50.88,Set the rule (Jul 2015–Aug 2016),0.01124
+Resort hotel,2015-12-20,Dec,12,48,0,0.0,48.76,Set the rule (Jul 2015–Aug 2016),0.00922
+Resort hotel,2015-12-21,Dec,12,61,1,0.01639,49.47,Set the rule (Jul 2015–Aug 2016),0.00922
+Resort hotel,2015-12-22,Dec,12,86,3,0.03488,53.4,Set the rule (Jul 2015–Aug 2016),0.00922
+Resort hotel,2015-12-23,Dec,12,99,3,0.0303,61.21,Set the rule (Jul 2015–Aug 2016),0.00922
+Resort hotel,2015-12-24,Dec,12,132,3,0.02273,61.61,Set the rule (Jul 2015–Aug 2016),0.00922
+Resort hotel,2015-12-25,Dec,12,157,20,0.12739,59.39,Set the rule (Jul 2015–Aug 2016),0.00922
+Resort hotel,2015-12-26,Dec,12,146,3,0.02055,58.99,Set the rule (Jul 2015–Aug 2016),0.00427
+Resort hotel,2015-12-27,Dec,12,136,5,0.03676,58.91,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2015-12-28,Dec,12,131,8,0.06107,61.84,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2015-12-29,Dec,12,96,6,0.0625,73.58,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2015-12-30,Dec,12,171,5,0.02924,125.52,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2015-12-31,Dec,12,181,4,0.0221,134.44,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-01,Jan,1,173,3,0.01734,132.54,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-02,Jan,1,147,1,0.0068,94.54,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-03,Jan,1,68,1,0.01471,61.86,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-04,Jan,1,88,8,0.09091,57.88,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-05,Jan,1,82,9,0.10976,53.31,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-06,Jan,1,79,7,0.08861,53.75,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-07,Jan,1,78,7,0.08974,53.09,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-08,Jan,1,60,6,0.1,51.56,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-09,Jan,1,75,10,0.13333,48.48,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-10,Jan,1,61,5,0.08197,45.7,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-11,Jan,1,66,2,0.0303,43.15,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-12,Jan,1,79,4,0.05063,44.02,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-13,Jan,1,72,7,0.09722,42.5,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-14,Jan,1,84,6,0.07143,42.52,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-15,Jan,1,78,6,0.07692,48.14,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-16,Jan,1,82,7,0.08537,48.84,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-17,Jan,1,46,4,0.08696,45.05,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-18,Jan,1,63,4,0.06349,41.19,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-19,Jan,1,73,5,0.06849,41.25,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-20,Jan,1,74,4,0.05405,38.55,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-21,Jan,1,61,5,0.08197,40.86,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-22,Jan,1,63,8,0.12698,45.23,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-23,Jan,1,78,7,0.08974,47.78,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-24,Jan,1,36,3,0.08333,44.57,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-25,Jan,1,39,3,0.07692,45.3,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-26,Jan,1,65,4,0.06154,40.84,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-27,Jan,1,54,4,0.07407,41.95,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-28,Jan,1,66,2,0.0303,45.52,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-29,Jan,1,61,1,0.01639,50.94,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-30,Jan,1,65,2,0.03077,50.97,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-01-31,Jan,1,39,1,0.02564,45.66,Set the rule (Jul 2015–Aug 2016),0.0
+Resort hotel,2016-02-01,Feb,2,61,7,0.11475,42.05,Set the rule (Jul 2015–Aug 2016),0.0034
+Resort hotel,2016-02-02,Feb,2,74,1,0.01351,41.01,Set the rule (Jul 2015–Aug 2016),0.01075
+Resort hotel,2016-02-03,Feb,2,78,3,0.03846,40.04,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-04,Feb,2,92,2,0.02174,41.65,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-05,Feb,2,99,2,0.0202,49.5,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-06,Feb,2,164,3,0.01829,54.22,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-07,Feb,2,149,5,0.03356,56.2,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-08,Feb,2,150,11,0.07333,56.27,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-09,Feb,2,102,9,0.08824,49.01,Set the rule (Jul 2015–Aug 2016),0.01411
+Resort hotel,2016-02-10,Feb,2,99,8,0.08081,47.21,Set the rule (Jul 2015–Aug 2016),0.01411
+Resort hotel,2016-02-11,Feb,2,86,5,0.05814,50.72,Set the rule (Jul 2015–Aug 2016),0.01411
+Resort hotel,2016-02-12,Feb,2,169,40,0.23669,60.5,Set the rule (Jul 2015–Aug 2016),0.01411
+Resort hotel,2016-02-13,Feb,2,213,43,0.20188,62.26,Set the rule (Jul 2015–Aug 2016),0.01411
+Resort hotel,2016-02-14,Feb,2,99,5,0.05051,59.05,Set the rule (Jul 2015–Aug 2016),0.01555
+Resort hotel,2016-02-15,Feb,2,85,4,0.04706,49.93,Set the rule (Jul 2015–Aug 2016),0.01639
+Resort hotel,2016-02-16,Feb,2,102,3,0.02941,48.32,Set the rule (Jul 2015–Aug 2016),0.01639
+Resort hotel,2016-02-17,Feb,2,115,3,0.02609,49.89,Set the rule (Jul 2015–Aug 2016),0.01639
+Resort hotel,2016-02-18,Feb,2,100,3,0.03,51.25,Set the rule (Jul 2015–Aug 2016),0.01639
+Resort hotel,2016-02-19,Feb,2,88,7,0.07955,52.63,Set the rule (Jul 2015–Aug 2016),0.01639
+Resort hotel,2016-02-20,Feb,2,94,8,0.08511,55.19,Set the rule (Jul 2015–Aug 2016),0.01687
+Resort hotel,2016-02-21,Feb,2,57,3,0.05263,51.38,Set the rule (Jul 2015–Aug 2016),0.01782
+Resort hotel,2016-02-22,Feb,2,91,4,0.04396,47.74,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-23,Feb,2,95,2,0.02105,46.45,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-24,Feb,2,93,1,0.01075,45.07,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-25,Feb,2,103,3,0.02913,48.45,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-26,Feb,2,124,3,0.02419,51.31,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-27,Feb,2,189,8,0.04233,55.89,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-28,Feb,2,174,8,0.04598,53.89,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-02-29,Feb,2,89,2,0.02247,47.56,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-03-01,Mar,3,117,5,0.04274,48.61,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-03-02,Mar,3,127,4,0.0315,48.93,Set the rule (Jul 2015–Aug 2016),0.01782
+Resort hotel,2016-03-03,Mar,3,106,5,0.04717,48.82,Set the rule (Jul 2015–Aug 2016),0.01782
+Resort hotel,2016-03-04,Mar,3,131,11,0.08397,50.45,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-03-05,Mar,3,140,8,0.05714,52.14,Set the rule (Jul 2015–Aug 2016),0.02063
+Resort hotel,2016-03-06,Mar,3,81,4,0.04938,48.16,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-07,Mar,3,130,12,0.09231,48.21,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-08,Mar,3,151,12,0.07947,46.11,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-09,Mar,3,156,8,0.05128,54.01,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-10,Mar,3,156,10,0.0641,56.13,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-11,Mar,3,185,16,0.08649,53.4,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-12,Mar,3,166,12,0.07229,52.32,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-13,Mar,3,91,3,0.03297,52.32,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-14,Mar,3,122,4,0.03279,50.82,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-15,Mar,3,138,2,0.01449,49.05,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-16,Mar,3,143,2,0.01399,45.93,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-17,Mar,3,159,3,0.01887,44.18,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-18,Mar,3,146,6,0.0411,49.15,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-19,Mar,3,182,8,0.04396,51.99,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-20,Mar,3,160,7,0.04375,54.87,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-21,Mar,3,184,7,0.03804,56.08,Set the rule (Jul 2015–Aug 2016),0.0214
+Resort hotel,2016-03-22,Mar,3,185,7,0.03784,57.8,Set the rule (Jul 2015–Aug 2016),0.02063
+Resort hotel,2016-03-23,Mar,3,161,7,0.04348,63.36,Set the rule (Jul 2015–Aug 2016),0.01925
+Resort hotel,2016-03-24,Mar,3,187,11,0.05882,77.55,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-25,Mar,3,196,9,0.04592,80.47,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-26,Mar,3,189,10,0.05291,81.05,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-27,Mar,3,113,6,0.0531,69.48,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-28,Mar,3,116,11,0.09483,64.12,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-29,Mar,3,128,13,0.10156,60.55,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-30,Mar,3,144,14,0.09722,60.85,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-03-31,Mar,3,186,20,0.10753,65.03,Set the rule (Jul 2015–Aug 2016),0.01858
+Resort hotel,2016-04-01,Apr,4,177,17,0.09605,67.01,Set the rule (Jul 2015–Aug 2016),0.01953
+Resort hotel,2016-04-02,Apr,4,178,15,0.08427,67.07,Set the rule (Jul 2015–Aug 2016),0.01953
+Resort hotel,2016-04-03,Apr,4,147,15,0.10204,68.11,Set the rule (Jul 2015–Aug 2016),0.01953
+Resort hotel,2016-04-04,Apr,4,143,7,0.04895,69.11,Set the rule (Jul 2015–Aug 2016),0.01953
+Resort hotel,2016-04-05,Apr,4,155,7,0.04516,69.42,Set the rule (Jul 2015–Aug 2016),0.02063
+Resort hotel,2016-04-06,Apr,4,125,5,0.04,66.6,Set the rule (Jul 2015–Aug 2016),0.02063
+Resort hotel,2016-04-07,Apr,4,159,4,0.02516,66.61,Set the rule (Jul 2015–Aug 2016),0.02063
+Resort hotel,2016-04-08,Apr,4,158,3,0.01899,66.09,Set the rule (Jul 2015–Aug 2016),0.02176
+Resort hotel,2016-04-09,Apr,4,170,4,0.02353,62.06,Set the rule (Jul 2015–Aug 2016),0.02333
+Resort hotel,2016-04-10,Apr,4,145,2,0.01379,62.08,Set the rule (Jul 2015–Aug 2016),0.02333
+Resort hotel,2016-04-11,Apr,4,164,2,0.0122,59.91,Set the rule (Jul 2015–Aug 2016),0.02333
+Resort hotel,2016-04-12,Apr,4,166,2,0.01205,59.63,Set the rule (Jul 2015–Aug 2016),0.02333
+Resort hotel,2016-04-13,Apr,4,179,1,0.00559,61.01,Set the rule (Jul 2015–Aug 2016),0.02333
+Resort hotel,2016-04-14,Apr,4,177,3,0.01695,62.73,Set the rule (Jul 2015–Aug 2016),0.02333
+Resort hotel,2016-04-15,Apr,4,156,4,0.02564,63.85,Set the rule (Jul 2015–Aug 2016),0.02176
+Resort hotel,2016-04-16,Apr,4,160,3,0.01875,66.92,Set the rule (Jul 2015–Aug 2016),0.02176
+Resort hotel,2016-04-17,Apr,4,125,3,0.024,67.36,Set the rule (Jul 2015–Aug 2016),0.02002
+Resort hotel,2016-04-18,Apr,4,161,2,0.01242,65.83,Set the rule (Jul 2015–Aug 2016),0.01893
+Resort hotel,2016-04-19,Apr,4,187,4,0.02139,65.65,Set the rule (Jul 2015–Aug 2016),0.01668
+Resort hotel,2016-04-20,Apr,4,157,6,0.03822,64.18,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-21,Apr,4,141,6,0.04255,65.11,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-22,Apr,4,176,6,0.03409,72.47,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-23,Apr,4,191,8,0.04188,74.69,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-24,Apr,4,192,9,0.04688,73.76,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-25,Apr,4,142,7,0.0493,67.26,Set the rule (Jul 2015–Aug 2016),0.01389
+Resort hotel,2016-04-26,Apr,4,143,10,0.06993,66.5,Set the rule (Jul 2015–Aug 2016),0.01389
+Resort hotel,2016-04-27,Apr,4,174,14,0.08046,68.95,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-28,Apr,4,159,11,0.06918,71.35,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-29,Apr,4,163,14,0.08589,72.5,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-04-30,Apr,4,190,14,0.07368,75.55,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-01,May,5,184,8,0.04348,73.94,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-02,May,5,190,10,0.05263,71.28,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-03,May,5,186,9,0.04839,69.41,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-04,May,5,172,9,0.05233,68.49,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-05,May,5,181,7,0.03867,64.54,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-06,May,5,170,10,0.05882,65.22,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-07,May,5,179,10,0.05587,66.08,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-08,May,5,188,12,0.06383,64.22,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-09,May,5,189,11,0.0582,64.95,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-10,May,5,172,6,0.03488,66.64,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-11,May,5,179,7,0.03911,66.78,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-12,May,5,182,4,0.02198,63.98,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-13,May,5,183,6,0.03279,65.85,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-14,May,5,187,8,0.04278,68.2,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-15,May,5,166,9,0.05422,72.93,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-16,May,5,173,11,0.06358,72.55,Set the rule (Jul 2015–Aug 2016),0.01424
+Resort hotel,2016-05-17,May,5,188,8,0.04255,68.91,Set the rule (Jul 2015–Aug 2016),0.01547
+Resort hotel,2016-05-18,May,5,174,8,0.04598,68.41,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-19,May,5,190,7,0.03684,69.49,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-20,May,5,180,9,0.05,70.53,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-21,May,5,186,9,0.04839,70.72,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-22,May,5,176,4,0.02273,68.99,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-23,May,5,181,4,0.0221,67.28,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-24,May,5,182,3,0.01648,66.68,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-25,May,5,188,6,0.03191,68.37,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-26,May,5,183,6,0.03279,72.26,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-27,May,5,179,13,0.07263,70.96,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-28,May,5,184,6,0.03261,73.19,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-29,May,5,168,7,0.04167,73.88,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-30,May,5,150,7,0.04667,78.59,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-05-31,May,5,177,8,0.0452,79.54,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-01,Jun,6,189,10,0.05291,83.53,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-02,Jun,6,186,6,0.03226,87.0,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-03,Jun,6,180,7,0.03889,90.31,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-04,Jun,6,185,4,0.02162,89.06,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-05,Jun,6,179,7,0.03911,88.11,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-06,Jun,6,190,9,0.04737,88.66,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-07,Jun,6,186,3,0.01613,91.86,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-08,Jun,6,184,2,0.01087,92.14,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-09,Jun,6,184,2,0.01087,93.03,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-10,Jun,6,187,5,0.02674,98.82,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-11,Jun,6,186,5,0.02688,94.78,Set the rule (Jul 2015–Aug 2016),0.01672
+Resort hotel,2016-06-12,Jun,6,173,4,0.02312,94.62,Set the rule (Jul 2015–Aug 2016),0.01785
+Resort hotel,2016-06-13,Jun,6,185,3,0.01622,94.22,Set the rule (Jul 2015–Aug 2016),0.02007
+Resort hotel,2016-06-14,Jun,6,186,3,0.01613,92.97,Set the rule (Jul 2015–Aug 2016),0.02007
+Resort hotel,2016-06-15,Jun,6,186,3,0.01613,90.21,Set the rule (Jul 2015–Aug 2016),0.02007
+Resort hotel,2016-06-16,Jun,6,179,3,0.01676,94.45,Set the rule (Jul 2015–Aug 2016),0.02007
+Resort hotel,2016-06-17,Jun,6,186,4,0.02151,95.21,Set the rule (Jul 2015–Aug 2016),0.02007
+Resort hotel,2016-06-18,Jun,6,182,5,0.02747,98.67,Set the rule (Jul 2015–Aug 2016),0.02151
+Resort hotel,2016-06-19,Jun,6,178,5,0.02809,93.5,Set the rule (Jul 2015–Aug 2016),0.02151
+Resort hotel,2016-06-20,Jun,6,180,5,0.02778,93.8,Set the rule (Jul 2015–Aug 2016),0.02151
+Resort hotel,2016-06-21,Jun,6,185,6,0.03243,90.77,Set the rule (Jul 2015–Aug 2016),0.01905
+Resort hotel,2016-06-22,Jun,6,188,9,0.04787,88.58,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-23,Jun,6,185,8,0.04324,84.83,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-24,Jun,6,189,11,0.0582,85.48,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-25,Jun,6,193,11,0.05699,96.21,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-26,Jun,6,189,6,0.03175,94.77,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-27,Jun,6,190,9,0.04737,92.01,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-28,Jun,6,186,5,0.02688,87.34,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-29,Jun,6,182,4,0.02198,87.42,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-06-30,Jun,6,186,5,0.02688,97.14,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-01,Jul,7,185,5,0.02703,98.51,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-02,Jul,7,188,5,0.0266,98.4,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-03,Jul,7,169,5,0.02959,96.82,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-04,Jul,7,186,6,0.03226,100.1,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-05,Jul,7,187,5,0.02674,103.08,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-06,Jul,7,186,5,0.02688,106.41,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-07,Jul,7,184,5,0.02717,107.48,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-08,Jul,7,185,6,0.03243,113.34,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-09,Jul,7,190,7,0.03684,115.58,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-10,Jul,7,184,5,0.02717,114.65,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-11,Jul,7,186,4,0.02151,118.25,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-12,Jul,7,188,4,0.02128,120.49,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-13,Jul,7,185,3,0.01622,122.29,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-14,Jul,7,183,5,0.02732,131.91,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-15,Jul,7,187,5,0.02674,143.59,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-16,Jul,7,186,4,0.02151,148.34,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-17,Jul,7,180,5,0.02778,153.01,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-18,Jul,7,186,6,0.03226,155.42,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-19,Jul,7,179,4,0.02235,157.34,Set the rule (Jul 2015–Aug 2016),0.01635
+Resort hotel,2016-07-20,Jul,7,183,4,0.02186,156.26,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-21,Jul,7,185,4,0.02162,161.96,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-22,Jul,7,186,3,0.01613,163.05,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-23,Jul,7,190,6,0.03158,166.39,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-24,Jul,7,179,3,0.01676,163.78,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-25,Jul,7,183,6,0.03279,163.71,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-26,Jul,7,186,6,0.03226,162.48,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-27,Jul,7,186,6,0.03226,163.64,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-28,Jul,7,183,6,0.03279,169.43,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-07-29,Jul,7,187,6,0.03209,169.96,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-07-30,Jul,7,180,5,0.02778,174.6,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-07-31,Jul,7,174,4,0.02299,167.86,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-01,Aug,8,183,3,0.01639,165.9,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-02,Aug,8,189,6,0.03175,169.97,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-03,Aug,8,187,5,0.02674,174.73,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-04,Aug,8,190,7,0.03684,182.8,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-05,Aug,8,190,7,0.03684,188.64,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-06,Aug,8,186,6,0.03226,190.24,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-07,Aug,8,185,7,0.03784,186.55,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-08,Aug,8,186,3,0.01613,185.91,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-09,Aug,8,184,1,0.00543,183.9,Set the rule (Jul 2015–Aug 2016),0.01622
+Resort hotel,2016-08-10,Aug,8,184,1,0.00543,188.13,Set the rule (Jul 2015–Aug 2016),0.0163
+Resort hotel,2016-08-11,Aug,8,180,1,0.00556,194.89,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-12,Aug,8,183,1,0.00546,192.91,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-13,Aug,8,186,3,0.01613,190.55,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-14,Aug,8,186,3,0.01613,192.16,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-15,Aug,8,183,4,0.02186,186.58,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-16,Aug,8,185,4,0.02162,187.92,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-17,Aug,8,186,3,0.01613,191.77,Set the rule (Jul 2015–Aug 2016),0.01658
+Resort hotel,2016-08-18,Aug,8,187,4,0.02139,192.92,Set the rule (Jul 2015–Aug 2016),0.0163
+Resort hotel,2016-08-19,Aug,8,185,3,0.01622,190.64,Set the rule (Jul 2015–Aug 2016),0.01617
+Resort hotel,2016-08-20,Aug,8,187,4,0.02139,192.42,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-21,Aug,8,182,2,0.01099,187.86,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-22,Aug,8,184,4,0.02174,191.11,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-23,Aug,8,185,3,0.01622,188.29,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-24,Aug,8,185,4,0.02162,186.1,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-25,Aug,8,190,7,0.03684,181.21,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-26,Aug,8,188,7,0.03723,178.51,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-27,Aug,8,191,8,0.04188,168.29,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-28,Aug,8,186,8,0.04301,168.31,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-29,Aug,8,188,9,0.04787,151.71,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-30,Aug,8,188,10,0.05319,146.24,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-08-31,Aug,8,179,8,0.04469,138.73,Set the rule (Jul 2015–Aug 2016),0.01613
+Resort hotel,2016-09-01,Sep,9,191,8,0.04188,134.4,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-02,Sep,9,190,7,0.03684,127.67,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-03,Sep,9,190,7,0.03684,121.78,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-04,Sep,9,186,4,0.02151,115.4,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-05,Sep,9,183,3,0.01639,110.27,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-06,Sep,9,185,2,0.01081,108.99,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-07,Sep,9,187,5,0.02674,108.73,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-08,Sep,9,188,6,0.03191,109.14,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-09,Sep,9,191,8,0.04188,112.91,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-10,Sep,9,185,3,0.01622,112.9,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-11,Sep,9,181,2,0.01105,108.67,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-12,Sep,9,185,4,0.02162,108.41,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2016-09-13,Sep,9,183,4,0.02186,106.55,Test it (Sep 2016–Aug 2017),0.01356
+Resort hotel,2016-09-14,Sep,9,178,6,0.03371,97.87,Test it (Sep 2016–Aug 2017),0.01356
+Resort hotel,2016-09-15,Sep,9,185,3,0.01622,86.54,Test it (Sep 2016–Aug 2017),0.01356
+Resort hotel,2016-09-16,Sep,9,184,3,0.0163,84.47,Test it (Sep 2016–Aug 2017),0.01356
+Resort hotel,2016-09-17,Sep,9,185,4,0.02162,86.98,Test it (Sep 2016–Aug 2017),0.01356
+Resort hotel,2016-09-18,Sep,9,187,5,0.02674,89.49,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-19,Sep,9,176,4,0.02273,93.12,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-20,Sep,9,186,3,0.01613,90.22,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-21,Sep,9,183,1,0.00546,86.78,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-22,Sep,9,186,3,0.01613,86.86,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-23,Sep,9,180,2,0.01111,87.48,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-24,Sep,9,187,4,0.02139,90.59,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-25,Sep,9,164,4,0.02439,87.29,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-26,Sep,9,188,6,0.03191,83.73,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-27,Sep,9,178,4,0.02247,85.65,Test it (Sep 2016–Aug 2017),0.01102
+Resort hotel,2016-09-28,Sep,9,187,5,0.02674,87.3,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-09-29,Sep,9,185,2,0.01081,84.26,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-09-30,Sep,9,186,3,0.01613,85.45,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-01,Oct,10,186,2,0.01075,83.44,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-02,Oct,10,181,2,0.01105,80.16,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-03,Oct,10,173,1,0.00578,80.63,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-04,Oct,10,185,1,0.00541,80.07,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-05,Oct,10,183,4,0.02186,77.53,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-06,Oct,10,182,4,0.02198,67.67,Test it (Sep 2016–Aug 2017),0.01081
+Resort hotel,2016-10-07,Oct,10,185,5,0.02703,68.21,Test it (Sep 2016–Aug 2017),0.01081
+Resort hotel,2016-10-08,Oct,10,185,6,0.03243,66.2,Test it (Sep 2016–Aug 2017),0.01078
+Resort hotel,2016-10-09,Oct,10,182,4,0.02198,65.35,Test it (Sep 2016–Aug 2017),0.01078
+Resort hotel,2016-10-10,Oct,10,161,2,0.01242,64.79,Test it (Sep 2016–Aug 2017),0.00827
+Resort hotel,2016-10-11,Oct,10,158,6,0.03797,65.71,Test it (Sep 2016–Aug 2017),0.00827
+Resort hotel,2016-10-12,Oct,10,184,7,0.03804,67.12,Test it (Sep 2016–Aug 2017),0.01078
+Resort hotel,2016-10-13,Oct,10,182,6,0.03297,65.98,Test it (Sep 2016–Aug 2017),0.01081
+Resort hotel,2016-10-14,Oct,10,183,2,0.01093,65.73,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-15,Oct,10,180,2,0.01111,66.39,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-16,Oct,10,187,4,0.02139,68.57,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-17,Oct,10,159,4,0.02516,66.9,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-18,Oct,10,179,5,0.02793,66.04,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-19,Oct,10,176,4,0.02273,66.34,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-20,Oct,10,182,3,0.01648,64.7,Test it (Sep 2016–Aug 2017),0.0109
+Resort hotel,2016-10-21,Oct,10,171,6,0.03509,66.37,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-22,Oct,10,184,8,0.04348,67.62,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-23,Oct,10,185,5,0.02703,64.69,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-24,Oct,10,166,6,0.03614,67.62,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-25,Oct,10,181,10,0.05525,67.09,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-26,Oct,10,183,4,0.02186,67.9,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-27,Oct,10,161,7,0.04348,70.78,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-28,Oct,10,170,9,0.05294,70.04,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-29,Oct,10,191,9,0.04712,63.77,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-30,Oct,10,179,11,0.06145,62.94,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-10-31,Oct,10,184,6,0.03261,60.87,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-01,Nov,11,173,5,0.0289,59.1,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-02,Nov,11,165,1,0.00606,55.43,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-03,Nov,11,177,1,0.00565,53.18,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-04,Nov,11,173,1,0.00578,55.45,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-05,Nov,11,171,1,0.00585,54.96,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-06,Nov,11,145,1,0.0069,53.75,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-07,Nov,11,151,4,0.02649,56.07,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-08,Nov,11,158,1,0.00633,54.49,Test it (Sep 2016–Aug 2017),0.01099
+Resort hotel,2016-11-09,Nov,11,157,2,0.01274,51.17,Test it (Sep 2016–Aug 2017),0.01087
+Resort hotel,2016-11-10,Nov,11,160,2,0.0125,53.13,Test it (Sep 2016–Aug 2017),0.01078
+Resort hotel,2016-11-11,Nov,11,164,3,0.01829,53.73,Test it (Sep 2016–Aug 2017),0.00841
+Resort hotel,2016-11-12,Nov,11,140,2,0.01429,53.33,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-13,Nov,11,132,1,0.00758,51.83,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-14,Nov,11,157,5,0.03185,52.29,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-15,Nov,11,168,4,0.02381,50.68,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-16,Nov,11,144,3,0.02083,49.95,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-17,Nov,11,149,1,0.00671,49.0,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-18,Nov,11,170,1,0.00588,51.55,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-19,Nov,11,181,0,0.0,52.09,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-20,Nov,11,138,1,0.00725,50.28,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-21,Nov,11,103,1,0.00971,49.33,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-22,Nov,11,109,3,0.02752,46.88,Test it (Sep 2016–Aug 2017),0.00595
+Resort hotel,2016-11-23,Nov,11,110,5,0.04545,47.78,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-11-24,Nov,11,106,2,0.01887,50.4,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-11-25,Nov,11,102,2,0.01961,54.4,Test it (Sep 2016–Aug 2017),0.00597
+Resort hotel,2016-11-26,Nov,11,108,1,0.00926,54.58,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-11-27,Nov,11,68,2,0.02941,51.6,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-11-28,Nov,11,82,3,0.03659,48.07,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-11-29,Nov,11,94,4,0.04255,49.06,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-11-30,Nov,11,64,4,0.0625,49.06,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-12-01,Dec,12,82,4,0.04878,53.81,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-12-02,Dec,12,114,2,0.01754,53.9,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-12-03,Dec,12,131,1,0.00763,58.71,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-12-04,Dec,12,70,1,0.01429,63.18,Test it (Sep 2016–Aug 2017),0.00587
+Resort hotel,2016-12-05,Dec,12,112,8,0.07143,66.41,Test it (Sep 2016–Aug 2017),0.00597
+Resort hotel,2016-12-06,Dec,12,116,10,0.08621,65.08,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-07,Dec,12,118,13,0.11017,64.17,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-08,Dec,12,120,16,0.13333,62.38,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-09,Dec,12,119,16,0.13445,63.55,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-10,Dec,12,132,18,0.13636,61.66,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-11,Dec,12,51,2,0.03922,52.32,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-12,Dec,12,64,3,0.04688,48.65,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-13,Dec,12,69,2,0.02899,46.9,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-14,Dec,12,78,2,0.02564,44.43,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-15,Dec,12,65,2,0.03077,47.7,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-16,Dec,12,75,2,0.02667,50.2,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-17,Dec,12,96,6,0.0625,53.95,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-18,Dec,12,61,4,0.06557,54.92,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-19,Dec,12,77,4,0.05195,52.6,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-20,Dec,12,81,7,0.08642,51.74,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-21,Dec,12,86,6,0.06977,55.11,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-22,Dec,12,92,4,0.04348,59.93,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-23,Dec,12,118,4,0.0339,64.19,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-24,Dec,12,147,5,0.03401,67.47,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-25,Dec,12,161,5,0.03106,66.54,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-26,Dec,12,157,4,0.02548,67.22,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-27,Dec,12,158,5,0.03165,65.27,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-28,Dec,12,154,4,0.02597,70.68,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-29,Dec,12,129,3,0.02326,79.05,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-30,Dec,12,183,4,0.02186,139.34,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2016-12-31,Dec,12,178,5,0.02809,152.49,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2017-01-01,Jan,1,126,2,0.01587,109.86,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2017-01-02,Jan,1,100,3,0.03,71.3,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2017-01-03,Jan,1,102,2,0.01961,65.28,Test it (Sep 2016–Aug 2017),0.00619
+Resort hotel,2017-01-04,Jan,1,107,5,0.04673,62.31,Test it (Sep 2016–Aug 2017),0.00652
+Resort hotel,2017-01-05,Jan,1,92,4,0.04348,56.28,Test it (Sep 2016–Aug 2017),0.0068
+Resort hotel,2017-01-06,Jan,1,99,3,0.0303,56.95,Test it (Sep 2016–Aug 2017),0.00707
+Resort hotel,2017-01-07,Jan,1,100,3,0.03,54.95,Test it (Sep 2016–Aug 2017),0.00741
+Resort hotel,2017-01-08,Jan,1,76,2,0.02632,51.53,Test it (Sep 2016–Aug 2017),0.0076
+Resort hotel,2017-01-09,Jan,1,77,2,0.02597,49.48,Test it (Sep 2016–Aug 2017),0.0076
+Resort hotel,2017-01-10,Jan,1,91,2,0.02198,45.55,Test it (Sep 2016–Aug 2017),0.00845
+Resort hotel,2017-01-11,Jan,1,91,6,0.06593,46.68,Test it (Sep 2016–Aug 2017),0.00845
+Resort hotel,2017-01-12,Jan,1,97,7,0.07216,46.31,Test it (Sep 2016–Aug 2017),0.00845
+Resort hotel,2017-01-13,Jan,1,76,5,0.06579,48.23,Test it (Sep 2016–Aug 2017),0.00845
+Resort hotel,2017-01-14,Jan,1,108,7,0.06481,57.39,Test it (Sep 2016–Aug 2017),0.00845
+Resort hotel,2017-01-15,Jan,1,58,3,0.05172,48.71,Test it (Sep 2016–Aug 2017),0.00948
+Resort hotel,2017-01-16,Jan,1,161,10,0.06211,52.23,Test it (Sep 2016–Aug 2017),0.00948
+Resort hotel,2017-01-17,Jan,1,162,13,0.08025,51.89,Test it (Sep 2016–Aug 2017),0.00948
+Resort hotel,2017-01-18,Jan,1,163,12,0.07362,52.82,Test it (Sep 2016–Aug 2017),0.00948
+Resort hotel,2017-01-19,Jan,1,89,6,0.06742,54.32,Test it (Sep 2016–Aug 2017),0.012
+Resort hotel,2017-01-20,Jan,1,74,3,0.04054,57.42,Test it (Sep 2016–Aug 2017),0.01508
+Resort hotel,2017-01-21,Jan,1,103,3,0.02913,56.01,Test it (Sep 2016–Aug 2017),0.01671
+Resort hotel,2017-01-22,Jan,1,84,2,0.02381,56.78,Test it (Sep 2016–Aug 2017),0.01821
+Resort hotel,2017-01-23,Jan,1,96,7,0.07292,51.69,Test it (Sep 2016–Aug 2017),0.01924
+Resort hotel,2017-01-24,Jan,1,103,7,0.06796,50.48,Test it (Sep 2016–Aug 2017),0.01924
+Resort hotel,2017-01-25,Jan,1,106,3,0.0283,48.68,Test it (Sep 2016–Aug 2017),0.01924
+Resort hotel,2017-01-26,Jan,1,111,3,0.02703,49.01,Test it (Sep 2016–Aug 2017),0.01961
+Resort hotel,2017-01-27,Jan,1,144,4,0.02778,52.4,Test it (Sep 2016–Aug 2017),0.02073
+Resort hotel,2017-01-28,Jan,1,166,12,0.07229,53.69,Test it (Sep 2016–Aug 2017),0.02192
+Resort hotel,2017-01-29,Jan,1,114,4,0.03509,50.0,Test it (Sep 2016–Aug 2017),0.02192
+Resort hotel,2017-01-30,Jan,1,97,3,0.03093,48.94,Test it (Sep 2016–Aug 2017),0.02192
+Resort hotel,2017-01-31,Jan,1,95,3,0.03158,48.13,Test it (Sep 2016–Aug 2017),0.02192
+Resort hotel,2017-02-01,Feb,2,79,2,0.02532,46.14,Test it (Sep 2016–Aug 2017),0.02192
+Resort hotel,2017-02-02,Feb,2,77,5,0.06494,46.02,Test it (Sep 2016–Aug 2017),0.02192
+Resort hotel,2017-02-03,Feb,2,91,4,0.04396,52.77,Test it (Sep 2016–Aug 2017),0.02262
+Resort hotel,2017-02-04,Feb,2,129,7,0.05426,53.58,Test it (Sep 2016–Aug 2017),0.02353
+Resort hotel,2017-02-05,Feb,2,84,2,0.02381,51.08,Test it (Sep 2016–Aug 2017),0.02464
+Resort hotel,2017-02-06,Feb,2,111,5,0.04505,59.07,Test it (Sep 2016–Aug 2017),0.02464
+Resort hotel,2017-02-07,Feb,2,110,5,0.04545,58.06,Test it (Sep 2016–Aug 2017),0.02464
+Resort hotel,2017-02-08,Feb,2,99,5,0.05051,50.01,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-02-09,Feb,2,104,5,0.04808,50.04,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-02-10,Feb,2,120,7,0.05833,53.97,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-02-11,Feb,2,140,12,0.08571,55.72,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-02-12,Feb,2,99,9,0.09091,54.21,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-13,Feb,2,147,10,0.06803,57.92,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-14,Feb,2,177,15,0.08475,58.92,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-15,Feb,2,164,11,0.06707,58.51,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-16,Feb,2,159,11,0.06918,56.7,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-17,Feb,2,163,14,0.08589,56.44,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-18,Feb,2,188,11,0.05851,57.23,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-19,Feb,2,163,9,0.05521,53.5,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-20,Feb,2,148,8,0.05405,53.06,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-21,Feb,2,152,9,0.05921,50.42,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-22,Feb,2,178,15,0.08427,50.93,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-23,Feb,2,190,23,0.12105,52.55,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-24,Feb,2,190,26,0.13684,56.19,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-25,Feb,2,199,15,0.07538,59.2,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-26,Feb,2,190,7,0.03684,62.26,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-27,Feb,2,167,8,0.0479,60.82,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-02-28,Feb,2,118,6,0.05085,57.67,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-03-01,Mar,3,128,3,0.02344,53.59,Test it (Sep 2016–Aug 2017),0.02381
+Resort hotel,2017-03-02,Mar,3,177,1,0.00565,47.65,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-03,Mar,3,184,7,0.03804,49.38,Test it (Sep 2016–Aug 2017),0.02565
+Resort hotel,2017-03-04,Mar,3,186,5,0.02688,50.02,Test it (Sep 2016–Aug 2017),0.02565
+Resort hotel,2017-03-05,Mar,3,180,5,0.02778,51.24,Test it (Sep 2016–Aug 2017),0.02614
+Resort hotel,2017-03-06,Mar,3,126,4,0.03175,55.45,Test it (Sep 2016–Aug 2017),0.02614
+Resort hotel,2017-03-07,Mar,3,146,3,0.02055,56.75,Test it (Sep 2016–Aug 2017),0.02667
+Resort hotel,2017-03-08,Mar,3,151,4,0.02649,56.17,Test it (Sep 2016–Aug 2017),0.02614
+Resort hotel,2017-03-09,Mar,3,176,5,0.02841,61.9,Test it (Sep 2016–Aug 2017),0.02565
+Resort hotel,2017-03-10,Mar,3,183,3,0.01639,62.16,Test it (Sep 2016–Aug 2017),0.02565
+Resort hotel,2017-03-11,Mar,3,180,7,0.03889,57.83,Test it (Sep 2016–Aug 2017),0.02565
+Resort hotel,2017-03-12,Mar,3,146,7,0.04795,52.83,Test it (Sep 2016–Aug 2017),0.02565
+Resort hotel,2017-03-13,Mar,3,173,8,0.04624,53.84,Test it (Sep 2016–Aug 2017),0.0261
+Resort hotel,2017-03-14,Mar,3,180,8,0.04444,57.02,Test it (Sep 2016–Aug 2017),0.0261
+Resort hotel,2017-03-15,Mar,3,178,8,0.04494,55.05,Test it (Sep 2016–Aug 2017),0.0259
+Resort hotel,2017-03-16,Mar,3,189,7,0.03704,55.49,Test it (Sep 2016–Aug 2017),0.0259
+Resort hotel,2017-03-17,Mar,3,186,7,0.03763,57.58,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-18,Mar,3,163,7,0.04294,62.79,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-19,Mar,3,159,5,0.03145,57.64,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-20,Mar,3,177,7,0.03955,57.69,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-21,Mar,3,183,4,0.02186,56.31,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-22,Mar,3,183,5,0.02732,56.15,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-23,Mar,3,153,3,0.01961,56.22,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-24,Mar,3,154,4,0.02597,56.52,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-25,Mar,3,176,1,0.00568,56.87,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-26,Mar,3,141,2,0.01418,55.05,Test it (Sep 2016–Aug 2017),0.0259
+Resort hotel,2017-03-27,Mar,3,150,3,0.02,53.69,Test it (Sep 2016–Aug 2017),0.0259
+Resort hotel,2017-03-28,Mar,3,159,5,0.03145,56.49,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-29,Mar,3,168,7,0.04167,58.58,Test it (Sep 2016–Aug 2017),0.02456
+Resort hotel,2017-03-30,Mar,3,171,6,0.03509,64.55,Test it (Sep 2016–Aug 2017),0.02362
+Resort hotel,2017-03-31,Mar,3,175,5,0.02857,66.9,Test it (Sep 2016–Aug 2017),0.02362
+Resort hotel,2017-04-01,Apr,4,160,1,0.00625,70.77,Test it (Sep 2016–Aug 2017),0.02265
+Resort hotel,2017-04-02,Apr,4,149,2,0.01342,71.55,Test it (Sep 2016–Aug 2017),0.0212
+Resort hotel,2017-04-03,Apr,4,169,16,0.09467,71.13,Test it (Sep 2016–Aug 2017),0.02027
+Resort hotel,2017-04-04,Apr,4,151,14,0.09272,72.52,Test it (Sep 2016–Aug 2017),0.02027
+Resort hotel,2017-04-05,Apr,4,182,5,0.02747,68.42,Test it (Sep 2016–Aug 2017),0.02027
+Resort hotel,2017-04-06,Apr,4,181,5,0.02762,70.02,Test it (Sep 2016–Aug 2017),0.02027
+Resort hotel,2017-04-07,Apr,4,164,7,0.04268,72.08,Test it (Sep 2016–Aug 2017),0.02027
+Resort hotel,2017-04-08,Apr,4,188,8,0.04255,75.81,Test it (Sep 2016–Aug 2017),0.0198
+Resort hotel,2017-04-09,Apr,4,168,9,0.05357,82.27,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-10,Apr,4,159,5,0.03145,88.14,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-11,Apr,4,187,9,0.04813,92.56,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-12,Apr,4,178,5,0.02809,95.11,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-13,Apr,4,183,4,0.02186,101.21,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-14,Apr,4,186,4,0.02151,105.21,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-15,Apr,4,172,6,0.03488,103.19,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-16,Apr,4,159,8,0.05031,96.94,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-17,Apr,4,155,8,0.05161,87.71,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-18,Apr,4,152,7,0.04605,78.51,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-19,Apr,4,145,7,0.04828,83.04,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-20,Apr,4,149,5,0.03356,82.06,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-21,Apr,4,146,8,0.05479,82.86,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-22,Apr,4,181,4,0.0221,83.4,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-23,Apr,4,181,5,0.02762,81.14,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-24,Apr,4,162,4,0.02469,82.26,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-25,Apr,4,176,3,0.01705,83.62,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-26,Apr,4,183,2,0.01093,83.15,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-27,Apr,4,174,4,0.02299,86.8,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-28,Apr,4,188,5,0.0266,90.02,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-29,Apr,4,191,8,0.04188,90.47,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-04-30,Apr,4,191,8,0.04188,89.62,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-05-01,May,5,176,4,0.02273,84.84,Test it (Sep 2016–Aug 2017),0.018
+Resort hotel,2017-05-02,May,5,160,3,0.01875,78.44,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-03,May,5,181,4,0.0221,75.37,Test it (Sep 2016–Aug 2017),0.01529
+Resort hotel,2017-05-04,May,5,183,6,0.03279,74.19,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-05,May,5,182,11,0.06044,78.05,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-06,May,5,162,8,0.04938,81.38,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-07,May,5,139,6,0.04317,77.92,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-08,May,5,169,11,0.06509,79.13,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-09,May,5,187,8,0.04278,80.21,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-10,May,5,174,5,0.02874,78.33,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-11,May,5,177,3,0.01695,82.78,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-12,May,5,182,3,0.01648,84.02,Test it (Sep 2016–Aug 2017),0.0179
+Resort hotel,2017-05-13,May,5,181,6,0.03315,85.17,Test it (Sep 2016–Aug 2017),0.0179
+Resort hotel,2017-05-14,May,5,176,6,0.03409,81.74,Test it (Sep 2016–Aug 2017),0.0179
+Resort hotel,2017-05-15,May,5,178,4,0.02247,75.72,Test it (Sep 2016–Aug 2017),0.0179
+Resort hotel,2017-05-16,May,5,187,5,0.02674,78.63,Test it (Sep 2016–Aug 2017),0.0179
+Resort hotel,2017-05-17,May,5,186,3,0.01613,77.57,Test it (Sep 2016–Aug 2017),0.0179
+Resort hotel,2017-05-18,May,5,186,3,0.01613,76.77,Test it (Sep 2016–Aug 2017),0.017
+Resort hotel,2017-05-19,May,5,185,4,0.02162,77.36,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-20,May,5,178,4,0.02247,79.29,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-21,May,5,187,11,0.05882,76.45,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-22,May,5,194,12,0.06186,78.93,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-23,May,5,185,7,0.03784,79.77,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-24,May,5,187,8,0.04278,76.71,Test it (Sep 2016–Aug 2017),0.01631
+Resort hotel,2017-05-25,May,5,182,2,0.01099,79.86,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-05-26,May,5,182,3,0.01648,81.38,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-05-27,May,5,177,3,0.01695,80.55,Test it (Sep 2016–Aug 2017),0.01631
+Resort hotel,2017-05-28,May,5,182,10,0.05495,91.32,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-29,May,5,192,12,0.0625,93.66,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-30,May,5,194,14,0.07216,96.2,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-05-31,May,5,193,14,0.07254,96.27,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-01,Jun,6,175,11,0.06286,104.96,Test it (Sep 2016–Aug 2017),0.01631
+Resort hotel,2017-06-02,Jun,6,187,14,0.07487,109.8,Test it (Sep 2016–Aug 2017),0.01631
+Resort hotel,2017-06-03,Jun,6,191,18,0.09424,108.6,Test it (Sep 2016–Aug 2017),0.01648
+Resort hotel,2017-06-04,Jun,6,183,14,0.0765,104.81,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-05,Jun,6,175,12,0.06857,103.1,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-06,Jun,6,187,12,0.06417,102.73,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-07,Jun,6,179,13,0.07263,102.01,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-08,Jun,6,178,13,0.07303,103.24,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-09,Jun,6,178,14,0.07865,105.26,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-10,Jun,6,190,12,0.06316,116.92,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-11,Jun,6,186,11,0.05914,108.94,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-12,Jun,6,183,11,0.06011,108.07,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-13,Jun,6,185,10,0.05405,107.25,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-14,Jun,6,187,11,0.05882,112.91,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-15,Jun,6,188,8,0.04255,113.27,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-16,Jun,6,186,7,0.03763,116.31,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-17,Jun,6,188,5,0.0266,119.0,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-18,Jun,6,172,3,0.01744,114.56,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-19,Jun,6,180,3,0.01667,116.15,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-20,Jun,6,179,2,0.01117,118.76,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-21,Jun,6,180,1,0.00556,118.31,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-22,Jun,6,181,1,0.00552,119.87,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-23,Jun,6,181,2,0.01105,123.42,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-24,Jun,6,185,3,0.01622,122.63,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-25,Jun,6,176,4,0.02273,113.12,Test it (Sep 2016–Aug 2017),0.01672
+Resort hotel,2017-06-26,Jun,6,187,5,0.02674,111.93,Test it (Sep 2016–Aug 2017),0.01658
+Resort hotel,2017-06-27,Jun,6,190,9,0.04737,113.0,Test it (Sep 2016–Aug 2017),0.01648
+Resort hotel,2017-06-28,Jun,6,181,7,0.03867,111.38,Test it (Sep 2016–Aug 2017),0.01648
+Resort hotel,2017-06-29,Jun,6,187,7,0.03743,114.51,Test it (Sep 2016–Aug 2017),0.01631
+Resort hotel,2017-06-30,Jun,6,183,8,0.04372,122.85,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-01,Jul,7,185,9,0.04865,128.45,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-02,Jul,7,176,6,0.03409,128.27,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-03,Jul,7,176,4,0.02273,129.67,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-04,Jul,7,187,5,0.02674,131.27,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-05,Jul,7,191,7,0.03665,133.57,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-06,Jul,7,184,1,0.00543,133.99,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-07,Jul,7,184,1,0.00543,136.49,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-08,Jul,7,187,3,0.01604,142.71,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-09,Jul,7,186,5,0.02688,147.1,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-10,Jul,7,188,6,0.03191,152.99,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-11,Jul,7,193,9,0.04663,155.61,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-12,Jul,7,185,3,0.01622,155.21,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-07-13,Jul,7,189,5,0.02646,162.47,Test it (Sep 2016–Aug 2017),0.01365
+Resort hotel,2017-07-14,Jul,7,183,4,0.02186,171.85,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-15,Jul,7,186,9,0.04839,178.35,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-16,Jul,7,174,9,0.05172,177.08,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-17,Jul,7,186,8,0.04301,180.45,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-18,Jul,7,188,7,0.03723,180.42,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-19,Jul,7,182,4,0.02198,181.48,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-20,Jul,7,182,6,0.03297,183.77,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-21,Jul,7,187,9,0.04813,181.55,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-22,Jul,7,181,4,0.0221,183.1,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-23,Jul,7,175,3,0.01714,184.62,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-24,Jul,7,189,4,0.02116,185.6,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-25,Jul,7,187,4,0.02139,187.82,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-26,Jul,7,184,6,0.03261,188.36,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-07-27,Jul,7,186,8,0.04301,189.11,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-07-28,Jul,7,191,9,0.04712,185.73,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-07-29,Jul,7,185,8,0.04324,188.7,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-07-30,Jul,7,183,6,0.03279,180.66,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-07-31,Jul,7,172,6,0.03488,184.87,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-01,Aug,8,189,5,0.02646,191.72,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-02,Aug,8,189,4,0.02116,193.96,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-03,Aug,8,190,12,0.06316,199.62,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-04,Aug,8,196,13,0.06633,202.09,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-05,Aug,8,189,8,0.04233,200.92,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-06,Aug,8,185,7,0.03784,202.11,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-07,Aug,8,188,4,0.02128,199.91,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-08,Aug,8,186,2,0.01075,199.5,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-09,Aug,8,188,5,0.0266,201.83,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-10,Aug,8,184,6,0.03261,200.6,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-11,Aug,8,188,5,0.0266,201.75,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-12,Aug,8,189,5,0.02646,202.34,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-13,Aug,8,184,7,0.03804,196.38,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-14,Aug,8,194,10,0.05155,197.49,Test it (Sep 2016–Aug 2017),0.01361
+Resort hotel,2017-08-15,Aug,8,187,8,0.04278,189.52,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-16,Aug,8,191,7,0.03665,194.94,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-17,Aug,8,192,10,0.05208,198.64,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-18,Aug,8,192,8,0.04167,203.25,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-19,Aug,8,191,7,0.03665,204.55,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-20,Aug,8,184,4,0.02174,199.23,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-21,Aug,8,185,1,0.00541,202.28,Test it (Sep 2016–Aug 2017),0.01111
+Resort hotel,2017-08-22,Aug,8,187,3,0.01604,203.29,Test it (Sep 2016–Aug 2017),0.01355
+Resort hotel,2017-08-23,Aug,8,185,2,0.01081,205.7,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-08-24,Aug,8,185,3,0.01622,205.2,Test it (Sep 2016–Aug 2017),0.01622
+Resort hotel,2017-08-25,Aug,8,184,2,0.01087,204.86,Test it (Sep 2016–Aug 2017),0.01668
+Resort hotel,2017-08-26,Aug,8,185,5,0.02703,200.22,Test it (Sep 2016–Aug 2017),0.01915
+Resort hotel,2017-08-27,Aug,8,184,5,0.02717,192.61,Test it (Sep 2016–Aug 2017),0.01915
+Resort hotel,2017-08-28,Aug,8,180,6,0.03333,191.56,Test it (Sep 2016–Aug 2017),0.01668
+Resort hotel,2017-08-29,Aug,8,182,9,0.04945,186.64,Test it (Sep 2016–Aug 2017),0.01613
+Resort hotel,2017-08-30,Aug,8,183,9,0.04918,178.08,Test it (Sep 2016–Aug 2017),0.01604
+Resort hotel,2017-08-31,Aug,8,181,11,0.06077,172.52,Test it (Sep 2016–Aug 2017),0.01604
